@@ -5,9 +5,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Kangning Cui">
-    <meta name="description" content="Geospatial AI for forest mapping and environmental monitoring: PRISM, PalmDSNet, S2DL, AwakeForest and ELDOR. Research, open code and UAV data.">
+    <meta name="description" content="I develop methods for mapping trees and land cover from aerial and satellite imagery. The aim is to make forest inventories and environmental monitoring less dependent on manual annotation.">
     <meta property="og:title" content="Geospatial AI | Kangning Cui">
-    <meta property="og:description" content="Geospatial AI for forest mapping and environmental monitoring: PRISM, PalmDSNet, S2DL, AwakeForest and ELDOR. Research, open code and UAV data.">
+    <meta property="og:description" content="I develop methods for mapping trees and land cover from aerial and satellite imagery. The aim is to make forest inventories and environmental monitoring less dependent on manual annotation.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://ckn3.github.io/projects/geospatial-ai.html">
     <link rel="canonical" href="https://ckn3.github.io/projects/geospatial-ai.html">
@@ -17,7 +17,7 @@
     <meta property="og:image:alt" content="Kangning Cui, Assistant Professor of Data Science at City University of Hong Kong (Dongguan)">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Geospatial AI | Kangning Cui">
-    <meta name="twitter:description" content="Geospatial AI for forest mapping and environmental monitoring: PRISM, PalmDSNet, S2DL, AwakeForest and ELDOR. Research, open code and UAV data.">
+    <meta name="twitter:description" content="I develop methods for mapping trees and land cover from aerial and satellite imagery. The aim is to make forest inventories and environmental monitoring less dependent on manual annotation.">
     <meta name="twitter:image" content="https://ckn3.github.io/assets/og-card.png?v=20261004">
     <meta name="twitter:image:alt" content="Kangning Cui, Assistant Professor of Data Science at City University of Hong Kong (Dongguan)">
     <meta name="theme-color" content="#faf9f6">
@@ -30,9 +30,9 @@
     <link rel="apple-touch-icon" sizes="180x180" href="../assets/icons/apple-touch-icon.png">
     <link rel="manifest" href="../site.webmanifest">
     <link rel="stylesheet" href="../styles/site.css?v=2026110502">
-    <link rel="stylesheet" href="../styles/research-projects.css?v=2026110401">
+    <link rel="stylesheet" href="../styles/research-projects.css?v=2026120101">
     <script src="../scripts/schema.js?v=2026110301" defer></script>
-    <script src="../scripts/citations.js?v=2026102503" defer></script>
+    <script src="../scripts/citations.js?v=2026120101" defer></script>
     <script src="../scripts/site.js?v=2026100305" defer></script>
     <script src="../scripts/project-figures.js?v=2026110302" defer></script>
     <title>Geospatial AI | Kangning Cui</title>
@@ -54,21 +54,34 @@
         </div>
     </header>
 
-    <main class="site-shell" id="main-content" tabindex="-1">
-        <div class="content content-top project-header">
-            <a class="project-back" href="../publications.html#geospatial-ai">Research / Geospatial AI</a>
-            <div class="page-header">
-                <p class="project-eyebrow">Geospatial AI</p>
-                <h1>Forest and land-cover mapping</h1>
-                <p class="page-intro">We map trees and land cover from aerial and satellite imagery. Our work provides methods, code, and annotated data for forest surveys and environmental monitoring.</p>
+    <main class="site-shell research-area-shell" id="main-content" tabindex="-1">
+        <nav class="research-area-nav" aria-label="Research areas">
+            <a href="../publications.html#research-topics" class="research-area-back">All research</a>
+            <div>
+                <a href="efficient-llm.html">Machine learning</a>
+                <a href="geospatial-ai.html" aria-current="page">Geospatial AI</a>
+                <a href="medical-ai.html">Medical AI</a>
             </div>
-        </div>
-        <nav class="page-jumps" aria-label="Project sections"><a href="#prism">PRISM</a><a href="#palmdsnet">PalmDSNet</a><a href="#s2dl">S2DL</a><a href="#recent-extensions">Recent work</a><a href="#open-data">Open data</a></nav>
-        <section class="content page-panel project-method" aria-labelledby="prism">
-            <div class="project-method-heading"><div><p class="project-eyebrow">IJCAI&#x27;25, Oral</p><h2 id="prism">PRISM</h2></div><p>Map individual palms</p></div>
-            <p class="project-method-intro">PRISM turns UAV imagery into palm locations and crown masks for forest inventories. The code combines object detection, SAM 2 segmentation, and geographic localization.</p>
-            <figure class="project-figure"><a href="../figures/publications/cui2025ijcai.webp" data-figure-title="PRISM: from aerial imagery to detected crowns and geographic locations." aria-label="Enlarge figure: PRISM: from aerial imagery to detected crowns and geographic locations."><img src="../figures/publications/cui2025ijcai.webp" alt="PRISM workflow: aerial forest imagery, palm detection, segmentation, and geographic mapping" width="1248" height="373" loading="lazy" decoding="async"><span class="figure-enlarge">Enlarge figure</span></a><figcaption>Studied on UAV imagery from 21 sites in western Ecuador, with 8,830 bounding boxes and 5,026 palm center points.</figcaption></figure>
-            <div class="project-resources" aria-label="PRISM resources"><a href="https://www.ijcai.org/proceedings/2025/1067" target="_blank" rel="noopener noreferrer">Paper</a> <a href="https://arxiv.org/abs/2502.13023" target="_blank" rel="noopener noreferrer">Preprint</a> <a href="../docs/posters/cui2025ijcai.pdf" target="_blank" rel="noopener noreferrer">Poster</a> <a href="../docs/slides/cui2025ijcai.pdf" target="_blank" rel="noopener noreferrer">Slides</a> <a href="https://github.com/Zippppo/PRISM" target="_blank" rel="noopener noreferrer">Code</a> <a href="https://www.ijcai.org/proceedings/2025/1067.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <details class="citation-details" data-citation-id="paper-palms-ijcai" data-title="Detection and Geographic Localization of Natural Objects in the Wild: A Case Study on Palms" data-source="https://www.ijcai.org/proceedings/2025/1067" data-source-label="IJCAI" data-note=""><summary class="citation-inline" aria-label="View BibTeX citation: Detection and Geographic Localization of Natural Objects in the Wild: A Case Study on Palms">BibTeX</summary><pre><code>@inproceedings{ijcai2025p1067,
+        </nav>
+        <header class="research-area-header">
+            <h1>Geospatial AI</h1>
+            <p>I develop methods for mapping trees and land cover from aerial and satellite imagery. The aim is to make forest inventories and environmental monitoring less dependent on manual annotation.</p>
+        </header>
+        <section class="research-area-work" aria-labelledby="selected-work">
+            <h2 id="selected-work">Selected work</h2>
+            <article class="research-work" id="prism">
+                <header class="research-work-heading">
+                    <h3><a href="../publications.html#paper-palms-ijcai" title="Detection and Geographic Localization of Natural Objects in the Wild: A Case Study on Palms">PRISM: mapping individual palms</a></h3>
+                    <p class="research-work-meta">IJCAI 2025, Oral · Co-first and corresponding author</p>
+                </header>
+                <figure class="project-figure research-work-figure">
+                    <a href="../figures/publications/cui2025ijcai.webp" data-figure-title="Detection and Geographic Localization of Natural Objects in the Wild: A Case Study on Palms" aria-label="Enlarge figure: PRISM: mapping individual palms">
+                        <img src="../figures/publications/cui2025ijcai.webp" alt="PRISM workflow from aerial forest images to palm detection, crown segmentation, and geographic mapping" width="1248" height="373" loading="eager" decoding="async">
+                        <span class="figure-enlarge">View figure</span>
+                    </a>
+                </figure>
+                <p class="research-work-description">PRISM converts UAV orthomosaics into palm locations and crown masks by combining object detection, SAM 2 segmentation, and geographic localization. It was developed for naturally occurring palms in dense tropical forests.</p>
+                <div class="project-resources research-work-resources" aria-label="PRISM: mapping individual palms resources"><a href="https://www.ijcai.org/proceedings/2025/1067" target="_blank" rel="noopener noreferrer">Paper</a> <a href="https://github.com/Zippppo/PRISM" target="_blank" rel="noopener noreferrer">Code</a> <details class="citation-details" data-citation-id="paper-palms-ijcai" data-title="Detection and Geographic Localization of Natural Objects in the Wild: A Case Study on Palms" data-source="https://www.ijcai.org/proceedings/2025/1067" data-source-label="IJCAI" data-note=""><summary class="citation-inline" aria-label="View BibTeX citation: Detection and Geographic Localization of Natural Objects in the Wild: A Case Study on Palms">BibTeX</summary><pre><code>@inproceedings{ijcai2025p1067,
   author = {Cui, Kangning and
             Zhu, Rongkun and
             Wang, Manqi and
@@ -92,14 +105,20 @@
   url = {https://doi.org/10.24963/ijcai.2025/1067},
   note = {AI and Social Good},
 }</code></pre></details></div>
-            <details class="text-disclosure project-citation"><summary>Full citation and authors</summary><div class="project-citation-body"><p><strong>Detection and Geographic Localization of Natural Objects in the Wild: A Case Study on Palms</strong> <span>[IJCAI&#x27;25, Oral]</span></p><p><span class="main-author">Kangning Cui</span><sup>†,*</sup>, Rongkun Zhu<sup>†</sup>, Manqi Wang, Wei Tang, Gregory D. Larsen, Victor P. Pauca, Sarra Alqahtani, Fan Yang, David Segurado, David Lutz, Jean-Michel Morel, and Miles R. Silman</p><p class="project-author-key">† First author · * Corresponding author</p><a href="../publications.html#paper-palms-ijcai">Abstract and publication details</a></div></details>
-        </section>
-
-        <section class="content page-panel project-method" aria-labelledby="palmdsnet">
-            <div class="project-method-heading"><div><p class="project-eyebrow">TGRS&#x27;25</p><h2 id="palmdsnet">PalmDSNet</h2></div><p>Count palms and model their distribution</p></div>
-            <p class="project-method-intro">PalmDSNet detects, segments, and counts canopy palms, then models their spatial distribution. Code and annotated UAV data are available to reproduce the study.</p>
-            <figure class="project-figure"><a href="../figures/publications/cui2025efficient.webp" data-figure-title="PalmDSNet: detection, segmentation, counting and model saliency." aria-label="Enlarge figure: PalmDSNet: detection, segmentation, counting and model saliency."><img src="../figures/publications/cui2025efficient.webp" alt="PalmDSNet workflow: UAV imagery, palm detection, segmentation, counting, and saliency maps" width="1251" height="358" loading="lazy" decoding="async"><span class="figure-enlarge">Enlarge figure</span></a><figcaption>The study covers 21 western Ecuador sites, from wet Chocó forests to drier southwestern forests.</figcaption></figure>
-            <div class="project-resources" aria-label="PalmDSNet resources"><a href="https://ieeexplore.ieee.org/document/11059236" target="_blank" rel="noopener noreferrer">Paper</a> <a href="https://arxiv.org/abs/2410.11124" target="_blank" rel="noopener noreferrer">Preprint</a> <a href="https://zenodo.org/records/13822508" target="_blank" rel="noopener noreferrer">Dataset</a> <a href="https://github.com/ckn3/palm-ds-sp" target="_blank" rel="noopener noreferrer">Code</a> <a href="https://arxiv.org/pdf/2410.11124" target="_blank" rel="noopener noreferrer">PDF (preprint)</a> <details class="citation-details" data-citation-id="paper-palms-tgrs" data-title="Efficient Localization and Spatial Distribution Modeling of Canopy Palms Using UAV Imagery" data-source="https://doi.org/10.1109/tgrs.2025.3584093" data-source-label="Publisher" data-note=""><summary class="citation-inline" aria-label="View BibTeX citation: Efficient Localization and Spatial Distribution Modeling of Canopy Palms Using UAV Imagery">BibTeX</summary><pre><code>@article{cui2025palmstgrs,
+            </article>
+            <article class="research-work" id="palmdsnet">
+                <header class="research-work-heading">
+                    <h3><a href="../publications.html#paper-palms-tgrs" title="Efficient Localization and Spatial Distribution Modeling of Canopy Palms Using UAV Imagery">PalmDSNet: from tree counts to spatial patterns</a></h3>
+                    <p class="research-work-meta">IEEE TGRS 2025 · Co-first and corresponding author</p>
+                </header>
+                <figure class="project-figure research-work-figure">
+                    <a href="../figures/publications/cui2025efficient.webp" data-figure-title="Efficient Localization and Spatial Distribution Modeling of Canopy Palms Using UAV Imagery" aria-label="Enlarge figure: PalmDSNet: from tree counts to spatial patterns">
+                        <img src="../figures/publications/cui2025efficient.webp" alt="PalmDSNet workflow for palm detection, segmentation, counting, and spatial distribution modeling" width="1251" height="358" loading="lazy" decoding="async">
+                        <span class="figure-enlarge">View figure</span>
+                    </a>
+                </figure>
+                <p class="research-work-description">PalmDSNet detects and counts canopy palms, then models their spatial distribution. The released dataset contains UAV imagery and expert annotations across five orthomosaics covering 449 hectares.</p>
+                <div class="project-resources research-work-resources" aria-label="PalmDSNet: from tree counts to spatial patterns resources"><a href="https://ieeexplore.ieee.org/document/11059236" target="_blank" rel="noopener noreferrer">Paper</a> <a href="https://github.com/ckn3/palm-ds-sp" target="_blank" rel="noopener noreferrer">Code</a> <a href="https://zenodo.org/records/13822508" target="_blank" rel="noopener noreferrer" id="open-data">Dataset</a> <details class="citation-details" data-citation-id="paper-palms-tgrs" data-title="Efficient Localization and Spatial Distribution Modeling of Canopy Palms Using UAV Imagery" data-source="https://doi.org/10.1109/tgrs.2025.3584093" data-source-label="Publisher" data-note=""><summary class="citation-inline" aria-label="View BibTeX citation: Efficient Localization and Spatial Distribution Modeling of Canopy Palms Using UAV Imagery">BibTeX</summary><pre><code>@article{cui2025palmstgrs,
   author = {Cui, Kangning and
             Tang, Wei and
             Zhu, Rongkun and
@@ -124,14 +143,20 @@
   doi = {10.1109/tgrs.2025.3584093},
   url = {https://doi.org/10.1109/tgrs.2025.3584093},
 }</code></pre></details></div>
-            <details class="text-disclosure project-citation"><summary>Full citation and authors</summary><div class="project-citation-body"><p><strong>Efficient Localization and Spatial Distribution Modeling of Canopy Palms Using UAV Imagery</strong> <span>[TGRS&#x27;25]</span></p><p><span class="main-author">Kangning Cui</span><sup>†,*</sup>, Wei Tang<sup>†</sup>, Rongkun Zhu, Manqi Wang, Gregory D. Larsen, Victor P. Pauca, Sarra Alqahtani, Fan Yang, David Segurado, Paul Fine, Jordan Karubian, Raymond H. Chan, Robert J. Plemmons, Jean-Michel Morel, and Miles R. Silman</p><p class="project-author-key">† First author · * Corresponding author</p><a href="../publications.html#paper-palms-tgrs">Abstract and publication details</a></div></details>
-        </section>
-
-        <section class="content page-panel project-method" aria-labelledby="s2dl">
-            <div class="project-method-heading"><div><p class="project-eyebrow">TGRS&#x27;24</p><h2 id="s2dl">S2DL</h2></div><p>Hyperspectral clustering without manual labels</p></div>
-            <p class="project-method-intro">S2DL groups hyperspectral pixels into clusters without labeled training data. Superpixels reduce the cost of building the diffusion graph; code is available for reproducing the clustering maps.</p>
-            <figure class="project-figure"><a href="../figures/publications/cui2024superpixel.webp" data-figure-title="S2DL: spatially regularized diffusion learning for hyperspectral clustering." aria-label="Enlarge figure: S2DL: spatially regularized diffusion learning for hyperspectral clustering."><img src="../figures/publications/cui2024superpixel.webp" alt="S2DL workflow: hyperspectral data, superpixels, diffusion geometry, and clustering without labels" width="1256" height="517" loading="lazy" decoding="async"><span class="figure-enlarge">Enlarge figure</span></a><figcaption>Evaluated on Indian Pines, Salinas, Salinas A, and WHU-Hi, with a Gaofen-5 application to mangrove mapping in Hong Kong’s Mai Po Nature Reserve.</figcaption></figure>
-            <div class="project-resources" aria-label="S2DL resources"><a href="https://ieeexplore.ieee.org/document/10491382" target="_blank" rel="noopener noreferrer">Paper</a> <a href="https://arxiv.org/abs/2312.15447" target="_blank" rel="noopener noreferrer">Preprint</a> <a href="https://github.com/ckn3/S2DL" target="_blank" rel="noopener noreferrer">Code</a> <a href="https://arxiv.org/pdf/2312.15447" target="_blank" rel="noopener noreferrer">PDF (preprint)</a> <details class="citation-details" data-citation-id="paper-s2dl" data-title="Superpixel-based and Spatially-regularized Diffusion Learning for Unsupervised Hyperspectral Image Clustering" data-source="https://doi.org/10.1109/tgrs.2024.3385202" data-source-label="Publisher" data-note=""><summary class="citation-inline" aria-label="View BibTeX citation: Superpixel-based and Spatially-regularized Diffusion Learning for Unsupervised Hyperspectral Image Clustering">BibTeX</summary><pre><code>@article{cui2024s2dl,
+            </article>
+            <article class="research-work" id="s2dl">
+                <header class="research-work-heading">
+                    <h3><a href="../publications.html#paper-s2dl" title="Superpixel-based and Spatially-regularized Diffusion Learning for Unsupervised Hyperspectral Image Clustering">S2DL: learning land cover without labels</a></h3>
+                    <p class="research-work-meta">IEEE TGRS 2024 · First and corresponding author</p>
+                </header>
+                <figure class="project-figure research-work-figure">
+                    <a href="../figures/publications/cui2024superpixel.webp" data-figure-title="Superpixel-based and Spatially-regularized Diffusion Learning for Unsupervised Hyperspectral Image Clustering" aria-label="Enlarge figure: S2DL: learning land cover without labels">
+                        <img src="../figures/publications/cui2024superpixel.webp" alt="S2DL workflow combining superpixels and diffusion geometry for unsupervised hyperspectral image clustering" width="1256" height="517" loading="lazy" decoding="async">
+                        <span class="figure-enlarge">View figure</span>
+                    </a>
+                </figure>
+                <p class="research-work-description">S2DL groups hyperspectral pixels without labeled training data, using superpixels to reduce the cost of diffusion-based clustering. Applications include mangrove mapping in Hong Kong’s Mai Po Nature Reserve.</p>
+                <div class="project-resources research-work-resources" aria-label="S2DL: learning land cover without labels resources"><a href="https://ieeexplore.ieee.org/document/10491382" target="_blank" rel="noopener noreferrer">Paper</a> <a href="https://github.com/ckn3/S2DL" target="_blank" rel="noopener noreferrer">Code</a> <details class="citation-details" data-citation-id="paper-s2dl" data-title="Superpixel-based and Spatially-regularized Diffusion Learning for Unsupervised Hyperspectral Image Clustering" data-source="https://doi.org/10.1109/tgrs.2024.3385202" data-source-label="Publisher" data-note=""><summary class="citation-inline" aria-label="View BibTeX citation: Superpixel-based and Spatially-regularized Diffusion Learning for Unsupervised Hyperspectral Image Clustering">BibTeX</summary><pre><code>@article{cui2024s2dl,
   author = {Cui, Kangning and
             Li, Ruoning and
             Polk, Sam L and
@@ -149,88 +174,33 @@
   doi = {10.1109/tgrs.2024.3385202},
   url = {https://doi.org/10.1109/tgrs.2024.3385202},
 }</code></pre></details></div>
-            <details class="text-disclosure project-citation"><summary>Full citation and authors</summary><div class="project-citation-body"><p><strong>Superpixel-based and Spatially-regularized Diffusion Learning for Unsupervised Hyperspectral Image Clustering</strong> <span>[TGRS&#x27;24]</span></p><p><span class="main-author">Kangning Cui</span><sup>†,*</sup>, Ruoning Li, Sam L. Polk, Yinyi Lin, Hongsheng Zhang, James M. Murphy, Robert J. Plemmons, and Raymond H. Chan</p><p class="project-author-key">† First author · * Corresponding author</p><a href="../publications.html#paper-s2dl">Abstract and publication details</a></div></details>
-        </section>
-        <section class="content page-panel" aria-labelledby="recent-extensions">
-            <div class="section-header"><h2 id="recent-extensions">Forest analysis and mining benchmarks</h2></div>
-            <div class="project-study-grid">
-            <article class="project-study">
-                <p class="project-status">IJCAI Demo&#39;26</p>
-                <h3>AwakeForest</h3>
-                <p>Inspect model predictions and refine annotations on large forest images in one interface. The demonstration uses the PALMS dataset.</p>
-                <div class="project-resources" aria-label="AwakeForest: An Interactive Geospatial Platform for Large-Scale Forest Imagery resources"><a href="https://arxiv.org/abs/2606.23542" target="_blank" rel="noopener noreferrer">Preprint</a> <a href="https://www.ijcai.org/proceedings/2026/986" target="_blank" rel="noopener noreferrer">Paper</a> <a href="https://ijcai.org/proceedings/2026/0986.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <details class="citation-details" data-citation-id="paper-awakeforest" data-title="AwakeForest: An Interactive Geospatial Platform for Large-Scale Forest Imagery" data-source="https://www.ijcai.org/proceedings/2026/986" data-source-label="IJCAI" data-note=""><summary class="citation-inline" aria-label="View BibTeX citation: AwakeForest: An Interactive Geospatial Platform for Large-Scale Forest Imagery">BibTeX</summary><pre><code>@inproceedings{ijcai2026p986,
-  author = {Prasai, Suraj and
-            Cui, Kangning and
-            Zhu, Rongkun and
-            Alqahtani, Sarra and
-            Zhang, Ying and
-            Pauca, Victor Pa{\&#39;u}l and
-            Silman, Miles R. and
-            Yang, Fan},
-  title = {{AwakeForest}: An Interactive Geospatial Platform for Large-Scale Forest Imagery},
-  booktitle = {Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence, {IJCAI}-26},
-  editor = {Calvanese, Diego},
-  year = {2026},
-  pages = {8487--8491},
-  publisher = {International Joint Conferences on Artificial Intelligence Organization},
-  month = {August},
-  doi = {10.24963/ijcai.2026/986},
-  url = {https://doi.org/10.24963/ijcai.2026/986},
-  note = {Demo Track},
-}</code></pre></details></div>
-                <a class="project-record-link" href="../publications.html#paper-awakeforest">Full publication record</a>
-
             </article>
-            <article class="project-study">
-                <p class="project-status">Preprint · 2026</p>
-                <h3>ELDOR</h3>
-                <p>A UAV dataset for evaluating how models recognize gold mining and surrounding land cover in the Amazon. The paper benchmarks segmentation, classification, and vision-language models; rare mining structures and recovery classes remain difficult.</p>
-                <div class="project-resources" aria-label="ELDOR: A Dataset and Benchmark for Illegal Gold Mining in the Amazon Rainforest resources"><a href="https://arxiv.org/abs/2605.15397" target="_blank" rel="noopener noreferrer">Preprint</a> <a href="https://arxiv.org/pdf/2605.15397v1" target="_blank" rel="noopener noreferrer">PDF</a> <details class="citation-details" data-citation-id="paper-eldor" data-title="ELDOR: A Dataset and Benchmark for Illegal Gold Mining in the Amazon Rainforest" data-source="https://arxiv.org/abs/2605.15397v1" data-source-label="arXiv" data-note="arXiv version 1; latest available on 1 December 2026."><summary class="citation-inline" aria-label="View BibTeX citation: ELDOR: A Dataset and Benchmark for Illegal Gold Mining in the Amazon Rainforest">BibTeX</summary><pre><code>@misc{cui2026eldor,
-  author = {Cui, Kangning and
-            Bohara, Surendra and
-            Prasai, Suraj and
-            Shao, Zishan and
-            Tang, Wei and
-            Pillaca, Martin and
-            Flores, Edwin and
-            Yang, Zhen and
-            Larsen, Gregory and
-            Dethier, Evan and
-            Lutz, David and
-            Morel, Jean-Michel and
-            Silman, Miles and
-            Pauca, Victor and
-            Yang, Fan},
-  title = {{ELDOR}: A Dataset and Benchmark for Illegal Gold Mining in the {Amazon} Rainforest},
-  year = {2026},
-  url = {https://arxiv.org/abs/2605.15397v1},
-  eprint = {2605.15397},
-  archiveprefix = {arXiv},
-  version = {1},
-  note = {arXiv preprint, version 1},
-}</code></pre></details></div>
-                <a class="project-record-link" href="../publications.html#paper-eldor">Full publication record</a>
-
-            </article>
-            </div>
-            <p class="project-data-note"><a href="../publications.html#paper-geotalos">GeoTALOS</a> supports automated landscape observation and spatial analysis (SIGSPATIAL’26, Applications Track).</p>
-            <p class="project-data-note"><a href="../publications.html?theme=geospatial-ai#all-publications">All Geospatial AI publications and preprints</a></p>
         </section>
-        <section class="content page-panel project-data" aria-labelledby="open-data">
-            <div class="section-header"><h2 id="open-data">Open data for canopy palm mapping</h2></div>
-            <p>Annotated UAV imagery for training and evaluating canopy palm detectors.</p>
-            <dl class="project-data-stats">
-                <div><dt>449 ha</dt><dd>Area covered by the five annotated orthomosaics</dd></div>
-                <div><dt>7,356</dt><dd>Bounding boxes on image patches</dd></div>
-                <div><dt>7,603</dt><dd>Palm centers across five orthomosaics</dd></div>
-            </dl>
-            <div class="project-resources"><a href="https://zenodo.org/records/13822508" target="_blank" rel="noopener noreferrer">Download dataset</a><a href="https://github.com/ckn3/palm-ds-sp" target="_blank" rel="noopener noreferrer">Code</a></div>
-            <p class="project-data-note">Counts refer to the PalmDSNet dataset (TGRS 2025); PRISM uses a separate annotation set. See the dataset record for its license and citation.</p>
+        <section class="research-area-related" aria-labelledby="recent-extensions">
+            <h2 id="recent-extensions">Further work</h2>
+            <ul class="research-related-list">
+                <li>
+                    <div><h3><a href="../publications.html#paper-awakeforest" title="AwakeForest: An Interactive Geospatial Platform for Large-Scale Forest Imagery">AwakeForest</a></h3><p>An interface for inspecting model outputs and refining annotations on large forest images.</p></div>
+                    <span class="research-related-venue">IJCAI Demo 2026</span>
+                </li>
+                <li>
+                    <div><h3><a href="../publications.html#paper-geotalos" title="GeoTALOS: A Geoscience Platform for Automated Landscape Observation and Spatial Analysis">GeoTALOS</a></h3><p>A geoscience platform for automated landscape observation and spatial analysis.</p></div>
+                    <span class="research-related-venue">SIGSPATIAL 2026, Applications Track · Accepted</span>
+                </li>
+                <li>
+                    <div><h3><a href="../publications.html#paper-eldor" title="ELDOR: A Dataset and Benchmark for Illegal Gold Mining in the Amazon Rainforest">ELDOR</a></h3><p>A UAV benchmark of mining activity and surrounding land cover in the Amazon.</p></div>
+                    <span class="research-related-venue">Preprint · 2026</span>
+                </li>
+                <li>
+                    <div><h3><a href="../publications.html#paper-cotton-jassid-phenotyping" title="UAV-Based Digital Phenotyping for Quantification of Cotton Jassid (Amrasca biguttula) Injury and Identification of Putatively Resistant Cotton Lines">Cotton pest phenotyping</a></h3><p>Quantifying cotton jassid injury from UAV imagery to support resistance screening.</p></div>
+                    <span class="research-related-venue">Agriculture 2026</span>
+                </li>
+            </ul>
         </section>
-        <section class="content page-panel project-contact" aria-labelledby="collaborate">
-            <h2 id="collaborate">Contact</h2>
-            <p><a href="mailto:kangning.cui@cityu-dg.edu.cn">Email Kangning Cui</a> · <a href="../team.html#prospective-applicants">Join the group</a></p>
-        </section>
+        <div class="research-area-end" id="collaborate">
+            <a href="../publications.html?theme=geospatial-ai#all-publications">All publications in this area</a>
+            <a href="mailto:kangning.cui@cityu-dg.edu.cn">Contact</a>
+        </div>
     </main>
     <footer class="site-footer">
         <div class="site-footer-inner">

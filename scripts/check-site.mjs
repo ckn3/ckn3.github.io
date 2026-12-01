@@ -110,7 +110,7 @@ for (const [id, citation] of Object.entries(data.citations)) {
 for (const [file, source] of [['publications.html', research], ['projects/geospatial-ai.html', html.get('projects/geospatial-ai.html')], ['projects/efficient-llm.html', html.get('projects/efficient-llm.html')], ['projects/medical-ai.html', html.get('projects/medical-ai.html')]]) {
     assert.doesNotMatch(source, /href="[^"]+\.bib(?:[?#][^"]*)?"/, `${file}: citations must not download`);
     const citations = [...source.matchAll(/<details class="citation-details" data-citation-id="([^"]+)"[^>]*>[\s\S]*?<code>([\s\S]*?)<\/code>[\s\S]*?<\/details>/g)];
-    assert.equal(citations.length, file === 'publications.html' ? relatedIds.length + paperIds.length : file === 'projects/medical-ai.html' ? 2 : 5, `${file}: missing static citation fallback`);
+    assert.equal(citations.length, file === 'publications.html' ? relatedIds.length + paperIds.length : 3, `${file}: missing static citation fallback`);
     for (const [, id, bibtex] of citations) {
         const escaped = data.citations[id].bibtex.trim().replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
         assert.equal(bibtex, escaped, `${file}: stale citation for ${id}`);

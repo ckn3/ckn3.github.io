@@ -5,9 +5,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Kangning Cui">
-    <meta name="description" content="Medical AI for biomedical signals and images: extending ECG foundation models to long recordings and finding cardiac phases without manual annotations. Research from Kangning Cui and collaborators.">
+    <meta name="description" content="I work on ECG and ultrasound analysis with limited annotations and training data. The methods reuse pretrained models or learn from the structure of a recording itself.">
     <meta property="og:title" content="Medical AI | Kangning Cui">
-    <meta property="og:description" content="Medical AI for biomedical signals and images: extending ECG foundation models to long recordings and finding cardiac phases without manual annotations. Research from Kangning Cui and collaborators.">
+    <meta property="og:description" content="I work on ECG and ultrasound analysis with limited annotations and training data. The methods reuse pretrained models or learn from the structure of a recording itself.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://ckn3.github.io/projects/medical-ai.html">
     <link rel="canonical" href="https://ckn3.github.io/projects/medical-ai.html">
@@ -17,7 +17,7 @@
     <meta property="og:image:alt" content="Kangning Cui, Assistant Professor of Data Science at City University of Hong Kong (Dongguan)">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Medical AI | Kangning Cui">
-    <meta name="twitter:description" content="Medical AI for biomedical signals and images: extending ECG foundation models to long recordings and finding cardiac phases without manual annotations. Research from Kangning Cui and collaborators.">
+    <meta name="twitter:description" content="I work on ECG and ultrasound analysis with limited annotations and training data. The methods reuse pretrained models or learn from the structure of a recording itself.">
     <meta name="twitter:image" content="https://ckn3.github.io/assets/og-card.png?v=20261004">
     <meta name="twitter:image:alt" content="Kangning Cui, Assistant Professor of Data Science at City University of Hong Kong (Dongguan)">
     <meta name="theme-color" content="#faf9f6">
@@ -30,9 +30,9 @@
     <link rel="apple-touch-icon" sizes="180x180" href="../assets/icons/apple-touch-icon.png">
     <link rel="manifest" href="../site.webmanifest">
     <link rel="stylesheet" href="../styles/site.css?v=2026110502">
-    <link rel="stylesheet" href="../styles/research-projects.css?v=2026110401">
+    <link rel="stylesheet" href="../styles/research-projects.css?v=2026120101">
     <script src="../scripts/schema.js?v=2026110301" defer></script>
-    <script src="../scripts/citations.js?v=2026102503" defer></script>
+    <script src="../scripts/citations.js?v=2026120101" defer></script>
     <script src="../scripts/site.js?v=2026100305" defer></script>
     <script src="../scripts/project-figures.js?v=2026110302" defer></script>
     <title>Medical AI | Kangning Cui</title>
@@ -54,22 +54,34 @@
         </div>
     </header>
 
-    <main class="site-shell" id="main-content" tabindex="-1">
-        <div class="content content-top project-header">
-            <a class="project-back" href="../publications.html#medical-ai">Research / Medical AI</a>
-            <div class="page-header">
-                <p class="project-eyebrow">Medical AI</p>
-                <h1>ECG and ultrasound analysis</h1>
-                <p class="page-intro">We adapt ECG models to longer recordings and identify cardiac phases in ultrasound without manual frame labels.</p>
+    <main class="site-shell research-area-shell" id="main-content" tabindex="-1">
+        <nav class="research-area-nav" aria-label="Research areas">
+            <a href="../publications.html#research-topics" class="research-area-back">All research</a>
+            <div>
+                <a href="efficient-llm.html">Machine learning</a>
+                <a href="geospatial-ai.html">Geospatial AI</a>
+                <a href="medical-ai.html" aria-current="page">Medical AI</a>
             </div>
-        </div>
-        <nav class="page-jumps" aria-label="Project sections"><a href="#ecg">Long-horizon ECG</a><a href="#cardiac-motion">Cardiac motion</a><a href="#related-work">Related work</a><a href="../publications.html?theme=medical-ai#all-publications">All publications</a></nav>
-        <section class="content page-panel project-method" aria-labelledby="ecg">
-            <div class="project-method-heading"><div><p class="project-eyebrow">NeurIPS’26, Poster</p><h2 id="ecg">Extend ECG models beyond ten seconds</h2></div></div>
-            <p class="project-author-role">Kangning Cui · Co-author</p>
-            <p class="project-method-intro">Reuse a pretrained 10-second ECG model on longer, variable-length recordings. A small trainable module combines information across time while the original model stays frozen.</p>
-            <figure class="project-figure"><a href="../figures/publications/tang2026neurips.webp" data-figure-title="Long-horizon ECG: a frozen backbone with a lightweight extension" aria-label="Enlarge figure: Long-horizon ECG: a frozen backbone with a lightweight extension"><img src="../figures/publications/tang2026neurips.webp" alt="Overview of extending frozen 10-second ECG foundation models to longer recordings with a lightweight plug-in module" width="966" height="583" loading="lazy" decoding="async"><span class="figure-enlarge">Enlarge figure</span></a><figcaption>The extension outperformed sliding-window and pooling baselines across the ECG tasks and backbones evaluated in the paper.</figcaption></figure>
-            <div class="project-resources" aria-label="Extending Pretrained 10-Second ECG Foundation Models to Longer Horizons resources"><a href="https://neurips.cc/virtual/2026/poster/150095" target="_blank" rel="noopener noreferrer">Paper</a> <a href="https://arxiv.org/abs/2605.16975" target="_blank" rel="noopener noreferrer">Preprint</a> <a href="https://arxiv.org/pdf/2605.16975" target="_blank" rel="noopener noreferrer">PDF (preprint)</a> <details class="citation-details" data-citation-id="paper-ecg-horizons-neurips" data-title="Extending Pretrained 10-Second ECG Foundation Models to Longer Horizons" data-source="https://neurips.cc/virtual/2026/poster/150095" data-source-label="NeurIPS" data-note="Accepted-paper citation from the official NeurIPS 2026 record."><summary class="citation-inline" aria-label="View BibTeX citation: Extending Pretrained 10-Second ECG Foundation Models to Longer Horizons">BibTeX</summary><pre><code>@inproceedings{tang2026extending,
+        </nav>
+        <header class="research-area-header">
+            <h1>Medical AI</h1>
+            <p>I work on ECG and ultrasound analysis with limited annotations and training data. The methods reuse pretrained models or learn from the structure of a recording itself.</p>
+        </header>
+        <section class="research-area-work" aria-labelledby="selected-work">
+            <h2 id="selected-work">Selected work</h2>
+            <article class="research-work" id="ecg">
+                <header class="research-work-heading">
+                    <h3><a href="../publications.html#paper-ecg-horizons-neurips" title="Extending Pretrained 10-Second ECG Foundation Models to Longer Horizons">Extending ECG models to longer recordings</a></h3>
+                    <p class="research-work-meta">NeurIPS 2026, Poster · Co-author</p>
+                </header>
+                <figure class="project-figure research-work-figure">
+                    <a href="../figures/publications/tang2026neurips.webp" data-figure-title="Extending Pretrained 10-Second ECG Foundation Models to Longer Horizons" aria-label="Enlarge figure: Extending ECG models to longer recordings">
+                        <img src="../figures/publications/tang2026neurips.webp" alt="Frozen 10-second ECG foundation model extended to longer recordings with a lightweight temporal module" width="966" height="583" loading="eager" decoding="async">
+                        <span class="figure-enlarge">View figure</span>
+                    </a>
+                </figure>
+                <p class="research-work-description">A lightweight extension lets frozen 10-second ECG models use longer, variable-length recordings. It combines information across time without retraining the backbone and improves on sliding-window and pooling baselines in the evaluated tasks.</p>
+                <div class="project-resources research-work-resources" aria-label="Extending ECG models to longer recordings resources"><a href="https://neurips.cc/virtual/2026/poster/150095" target="_blank" rel="noopener noreferrer">Paper</a> <details class="citation-details" data-citation-id="paper-ecg-horizons-neurips" data-title="Extending Pretrained 10-Second ECG Foundation Models to Longer Horizons" data-source="https://neurips.cc/virtual/2026/poster/150095" data-source-label="NeurIPS" data-note="Accepted-paper citation from the official NeurIPS 2026 record."><summary class="citation-inline" aria-label="View BibTeX citation: Extending Pretrained 10-Second ECG Foundation Models to Longer Horizons">BibTeX</summary><pre><code>@inproceedings{tang2026extending,
   author = {Tang, Wei and
             Han, Jinpei and
             Cui, Kangning and
@@ -89,14 +101,20 @@
   url = {https://neurips.cc/virtual/2026/poster/150095},
   note = {Accepted conference paper},
 }</code></pre></details></div>
-            <details class="text-disclosure project-citation"><summary>Full citation and authors</summary><div class="project-citation-body"><p><strong>Extending Pretrained 10-Second ECG Foundation Models to Longer Horizons</strong></p><p>Wei Tang, Jinpei Han, <span class="main-author">Kangning Cui</span>, Mattia Carletti, Fredrik K. Gustafsson, Shreyank N Gowda, Patitapaban Palo, Anshul Thakur, Lei Clifton, Jean-Michel Morel, Raymond H. Chan, David A. Clifton, and Xiao Gu</p><a href="../publications.html#paper-ecg-horizons-neurips">Full publication record</a></div></details>
-        </section>
-        <section class="content page-panel project-method" aria-labelledby="cardiac-motion">
-            <div class="project-method-heading"><div><p class="project-eyebrow">MICCAI’25, Oral</p><h2 id="cardiac-motion">Find cardiac phases without manual labels</h2></div></div>
-            <p class="project-author-role">Kangning Cui · Co-author</p>
-            <p class="project-method-intro">Identify end-diastolic and end-systolic frames in adult and fetal ultrasound videos without manual phase labels. The model learns cardiac motion by reconstructing video; implementation code is available.</p>
-            <figure class="project-figure"><a href="../figures/publications/yang2025miccai.webp" data-figure-title="Cardiac phase detection through latent motion trajectories" aria-label="Enlarge figure: Cardiac phase detection through latent motion trajectories"><img src="../figures/publications/yang2025miccai.webp" alt="Cardiac motion profiling: an ultrasound reconstruction model separates static structure from motion and identifies end-diastole and end-systole along a latent trajectory" width="917" height="526" loading="lazy" decoding="async"><span class="figure-enlarge">Enlarge figure</span></a><figcaption>On EchoNet-Dynamic, mean absolute error is 3 frames for end-diastole and 2 for end-systole.</figcaption></figure>
-            <div class="project-resources" aria-label="Latent Motion Profiling for Annotation-free Cardiac Phase Detection in Adult and Fetal Echocardiography Videos resources"><a href="https://link.springer.com/chapter/10.1007/978-3-032-05185-1_31" target="_blank" rel="noopener noreferrer">Paper</a> <a href="https://github.com/YingyuYyy/CardiacPhase" target="_blank" rel="noopener noreferrer">Code</a> <a href="https://arxiv.org/pdf/2507.05154" target="_blank" rel="noopener noreferrer">PDF (preprint)</a> <details class="citation-details" data-citation-id="paper-cardiac-phase" data-title="Latent Motion Profiling for Annotation-free Cardiac Phase Detection in Adult and Fetal Echocardiography Videos" data-source="https://doi.org/10.1007/978-3-032-05185-1_31" data-source-label="Springer" data-note="Publisher citation: the MICCAI 2025 volume has a 2026 publication year."><summary class="citation-inline" aria-label="View BibTeX citation: Latent Motion Profiling for Annotation-free Cardiac Phase Detection in Adult and Fetal Echocardiography Videos">BibTeX</summary><pre><code>@inproceedings{10.1007/978-3-032-05185-1_31,
+            </article>
+            <article class="research-work" id="cardiac-motion">
+                <header class="research-work-heading">
+                    <h3><a href="../publications.html#paper-cardiac-phase" title="Latent Motion Profiling for Annotation-free Cardiac Phase Detection in Adult and Fetal Echocardiography Videos">Cardiac phase detection without frame labels</a></h3>
+                    <p class="research-work-meta">MICCAI 2025, Oral · Co-author</p>
+                </header>
+                <figure class="project-figure research-work-figure">
+                    <a href="../figures/publications/yang2025miccai.webp" data-figure-title="Latent Motion Profiling for Annotation-free Cardiac Phase Detection in Adult and Fetal Echocardiography Videos" aria-label="Enlarge figure: Cardiac phase detection without frame labels">
+                        <img src="../figures/publications/yang2025miccai.webp" alt="Latent cardiac motion trajectories used to identify end-diastolic and end-systolic ultrasound frames" width="917" height="526" loading="lazy" decoding="async">
+                        <span class="figure-enlarge">View figure</span>
+                    </a>
+                </figure>
+                <p class="research-work-description">A video reconstruction model learns cardiac motion and identifies end-diastolic and end-systolic frames without manual phase labels. The released implementation covers adult and fetal echocardiography.</p>
+                <div class="project-resources research-work-resources" aria-label="Cardiac phase detection without frame labels resources"><a href="https://link.springer.com/chapter/10.1007/978-3-032-05185-1_31" target="_blank" rel="noopener noreferrer">Paper</a> <a href="https://github.com/YingyuYyy/CardiacPhase" target="_blank" rel="noopener noreferrer">Code</a> <details class="citation-details" data-citation-id="paper-cardiac-phase" data-title="Latent Motion Profiling for Annotation-free Cardiac Phase Detection in Adult and Fetal Echocardiography Videos" data-source="https://doi.org/10.1007/978-3-032-05185-1_31" data-source-label="Springer" data-note="Publisher citation: the MICCAI 2025 volume has a 2026 publication year."><summary class="citation-inline" aria-label="View BibTeX citation: Latent Motion Profiling for Annotation-free Cardiac Phase Detection in Adult and Fetal Echocardiography Videos">BibTeX</summary><pre><code>@inproceedings{10.1007/978-3-032-05185-1_31,
   author = {Yang, Yingyu and
             Yang, Qianye and
             Cui, Kangning and
@@ -125,21 +143,76 @@
   doi = {10.1007/978-3-032-05185-1_31},
   url = {https://doi.org/10.1007/978-3-032-05185-1_31},
 }</code></pre></details></div>
-            <details class="text-disclosure project-citation"><summary>Full citation and authors</summary><div class="project-citation-body"><p><strong>Latent Motion Profiling for Annotation-free Cardiac Phase Detection in Adult and Fetal Echocardiography Videos</strong></p><p>Yingyu Yang, Qianye Yang, <span class="main-author">Kangning Cui</span>, Can Peng, Elena D'Alberti, Netzahualcoyotl Hernandez-Cruz, Olga Patey, Aris Papageorghiou, and Alison Noble</p><a href="../publications.html#paper-cardiac-phase">Full publication record</a></div></details>
+            </article>
+            <article class="research-work" id="ultrasound-restoration">
+                <header class="research-work-heading">
+                    <h3><a href="../publications.html#paper-blind-ultrasound" title="Blind Restoration of High-Resolution Ultrasound Video">Deep Ultrasound Prior</a></h3>
+                    <p class="research-work-meta">MICCAI 2025 · Co-author</p>
+                </header>
+                <figure class="project-figure research-work-figure">
+                    <a href="../figures/publications/chen2025miccai.webp" data-figure-title="Blind Restoration of High-Resolution Ultrasound Video" aria-label="Enlarge figure: Deep Ultrasound Prior">
+                        <img src="../figures/publications/chen2025miccai.webp" alt="Deep Ultrasound Prior adapts an encoder-decoder to ultrasound video frames for self-supervised restoration" width="931" height="375" loading="lazy" decoding="async">
+                        <span class="figure-enlarge">View figure</span>
+                    </a>
+                </figure>
+                <p class="research-work-description">Deep Ultrasound Prior restores resolution and reduces noise by adapting a network to the ultrasound video being processed. It requires no paired low- and high-resolution training examples.</p>
+                <div class="project-resources research-work-resources" aria-label="Deep Ultrasound Prior resources"><a href="https://link.springer.com/chapter/10.1007/978-3-032-04947-6_8" target="_blank" rel="noopener noreferrer">Paper</a> <details class="citation-details" data-citation-id="paper-blind-ultrasound" data-title="Blind Restoration of High-Resolution Ultrasound Video" data-source="https://doi.org/10.1007/978-3-032-04947-6_8" data-source-label="Springer" data-note="Publisher citation: the MICCAI 2025 volume has a 2026 publication year."><summary class="citation-inline" aria-label="View BibTeX citation: Blind Restoration of High-Resolution Ultrasound Video">BibTeX</summary><pre><code>@inproceedings{10.1007/978-3-032-04947-6_8,
+  author = {Chen, Chu and
+            Cui, Kangning and
+            Cascarano, Pasquale and
+            Tang, Wei and
+            Piccolomini, Elena Loli and
+            Chan, Raymond H.},
+  title = {Blind Restoration of High-Resolution Ultrasound Video},
+  booktitle = {Medical Image Computing and Computer Assisted Intervention -- {MICCAI} 2025},
+  editor = {Gee, James C. and
+            Alexander, Daniel C. and
+            Hong, Jaesung and
+            Iglesias, Juan Eugenio and
+            Sudre, Carole H. and
+            Venkataraman, Archana and
+            Golland, Polina and
+            Kim, Jong Hyo and
+            Park, Jinah},
+  year = {2026},
+  pages = {77--87},
+  publisher = {Springer Nature Switzerland},
+  address = {Cham},
+  isbn = {978-3-032-04947-6},
+  doi = {10.1007/978-3-032-04947-6_8},
+  url = {https://doi.org/10.1007/978-3-032-04947-6_8},
+}</code></pre></details></div>
+            </article>
         </section>
-        <section class="content page-panel" aria-labelledby="related-work">
-            <div class="section-header"><h2 id="related-work">Related biomedical research</h2></div>
-            <ul class="medical-related"><li><span>MICCAI&#x27;25</span><div><a href="../publications.html#paper-blind-ultrasound">Ultrasound restoration</a><p>Restore resolution in ultrasound video.</p></div></li>
-<li><span>FIMH&#x27;25</span><div><a href="../publications.html#paper-fetal-tracking">Fetal heart tracking</a><p>Track fetal heart position across video frames.</p></div></li>
-<li><span>ISBI&#x27;25, Oral</span><div><a href="../publications.html#paper-bilateral-warping">ECG analysis</a><p>Bilateral signal warping for left ventricular hypertrophy diagnosis.</p></div></li>
-<li><span>CIBM&#x27;24</span><div><a href="../publications.html#paper-cell-segmentation">Cell microscopy</a><p>Detection and instance segmentation of unstained living cells.</p></div></li>
-<li><span>ISBI&#x27;24</span><div><a href="../publications.html#paper-hard-exudates">Retinal imaging</a><p>Hard exudate detection with supervised contrastive learning.</p></div></li></ul>
-            <p class="project-data-note"><a href="../publications.html?theme=medical-ai#all-publications">Browse all Medical AI publications</a> · <a href="../publications.html#patents">Related patents</a></p>
+        <section class="research-area-related" aria-labelledby="related-work">
+            <h2 id="related-work">Further work</h2>
+            <ul class="research-related-list">
+                <li>
+                    <div><h3><a href="../publications.html#paper-ultradiff" title="Diffusion Plug-in Priors for Self-Supervised Ultrasound Video Restoration">UltraDiff</a></h3><p>Frozen diffusion priors for self-supervised ultrasound video restoration.</p></div>
+                    <span class="research-related-venue">Preprint · 2026</span>
+                </li>
+                <li>
+                    <div><h3><a href="../publications.html#paper-fetal-tracking" title="A Deep Learning Framework for Fetal Heart Tracking in Ultrasound Videos: Toward Enhanced Congenital Heart Defects Detection">Fetal heart tracking</a></h3><p>Tracking the fetal heart across ultrasound video frames.</p></div>
+                    <span class="research-related-venue">FIMH 2025</span>
+                </li>
+                <li>
+                    <div><h3><a href="../publications.html#paper-bilateral-warping" title="Bilateral Signal Warping for Left Ventricular Hypertrophy Diagnosis">ECG signal alignment</a></h3><p>Bilateral signal warping for left ventricular hypertrophy diagnosis.</p></div>
+                    <span class="research-related-venue">ISBI 2025, Oral</span>
+                </li>
+                <li>
+                    <div><h3><a href="../publications.html#paper-cell-segmentation" title="Accurate Detection and Instance Segmentation of Unstained Living Adherent Cells in Differential Interference Contrast Images">Cell microscopy</a></h3><p>Detecting and segmenting unstained living cells in differential interference contrast images.</p></div>
+                    <span class="research-related-venue">CIBM 2024</span>
+                </li>
+                <li>
+                    <div><h3><a href="../publications.html#paper-hard-exudates" title="Optimized Hard Exudate Detection with Supervised Contrastive Learning">Retinal imaging</a></h3><p>Hard exudate detection with supervised contrastive learning.</p></div>
+                    <span class="research-related-venue">ISBI 2024</span>
+                </li>
+            </ul>
         </section>
-        <section class="content page-panel project-contact" aria-labelledby="collaborate">
-            <h2 id="collaborate">Contact</h2>
-            <p><a href="mailto:kangning.cui@cityu-dg.edu.cn">Email Kangning Cui</a> · <a href="../team.html#prospective-applicants">Join the group</a></p>
-        </section>
+        <div class="research-area-end" id="collaborate">
+            <a href="../publications.html?theme=medical-ai#all-publications">All publications in this area</a>
+            <a href="mailto:kangning.cui@cityu-dg.edu.cn">Contact</a>
+        </div>
     </main>
     <footer class="site-footer">
         <div class="site-footer-inner">
@@ -152,7 +225,7 @@
                 <a href="https://orcid.org/0000-0002-1856-5064" target="_blank" rel="noopener noreferrer">ORCID</a>
                 <a href="https://www.scopus.com/authid/detail.uri?authorId=57226829865" target="_blank" rel="noopener noreferrer">Scopus</a>
             </div>
-            <div class="site-footer-meta">Last updated: November 2026</div>
+            <div class="site-footer-meta">Last updated: December 2026</div>
         </div>
     </footer>
 </body>
