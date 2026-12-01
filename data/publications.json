@@ -1823,7 +1823,7 @@
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2610.05504v1"
       },
-      "note": "arXiv version 1; latest available on 25 October 2026.",
+      "note": "arXiv version 1; latest available on 1 December 2026.",
       "metadataSources": [
         "https://arxiv.org/abs/2610.05504v1",
         "https://arxiv.org/abs/2610.05504",
@@ -1840,7 +1840,7 @@
         }
       ],
       "verification": {
-        "checkedOn": "2026-10-25",
+        "checkedOn": "2026-12-01",
         "version": "arxiv-preprint",
         "source": "https://arxiv.org/abs/2610.05504v1"
       },
@@ -1867,7 +1867,7 @@
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2610.00930v1"
       },
-      "note": "arXiv version 1; latest available on 25 October 2026.",
+      "note": "arXiv version 1; latest available on 1 December 2026.",
       "metadataSources": [
         "https://arxiv.org/abs/2610.00930v1",
         "https://arxiv.org/abs/2610.00930",
@@ -1884,7 +1884,7 @@
         }
       ],
       "verification": {
-        "checkedOn": "2026-10-25",
+        "checkedOn": "2026-12-01",
         "version": "arxiv-preprint",
         "source": "https://arxiv.org/abs/2610.00930v1"
       },
@@ -1911,7 +1911,7 @@
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2609.37902v1"
       },
-      "note": "arXiv version 1; latest available on 25 October 2026.",
+      "note": "arXiv version 1; latest available on 1 December 2026.",
       "metadataSources": [
         "https://arxiv.org/abs/2609.37902v1",
         "https://arxiv.org/abs/2609.37902",
@@ -1928,7 +1928,7 @@
         }
       ],
       "verification": {
-        "checkedOn": "2026-10-25",
+        "checkedOn": "2026-12-01",
         "version": "arxiv-preprint",
         "source": "https://arxiv.org/abs/2609.37902v1"
       },
@@ -1955,7 +1955,7 @@
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2608.09176v1"
       },
-      "note": "arXiv version 1; latest available on 25 October 2026.",
+      "note": "arXiv version 1; latest available on 1 December 2026.",
       "metadataSources": [
         "https://arxiv.org/abs/2608.09176v1",
         "https://arxiv.org/abs/2608.09176",
@@ -1972,7 +1972,7 @@
         }
       ],
       "verification": {
-        "checkedOn": "2026-10-25",
+        "checkedOn": "2026-12-01",
         "version": "arxiv-preprint",
         "source": "https://arxiv.org/abs/2608.09176v1"
       },
@@ -1999,7 +1999,7 @@
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2608.09168v1"
       },
-      "note": "arXiv version 1; latest available on 25 October 2026.",
+      "note": "arXiv version 1; latest available on 1 December 2026.",
       "metadataSources": [
         "https://arxiv.org/abs/2608.09168v1",
         "https://arxiv.org/abs/2608.09168",
@@ -2016,7 +2016,7 @@
         }
       ],
       "verification": {
-        "checkedOn": "2026-10-25",
+        "checkedOn": "2026-12-01",
         "version": "arxiv-preprint",
         "source": "https://arxiv.org/abs/2608.09168v1"
       },
@@ -2038,13 +2038,14 @@
     },
     "paper-provenance-audit": {
       "title": "Auditing Provenance Sensitivity in LLM Agent Action Selection",
-      "bibtex": "@misc{liao2026auditing,\n  author = {Liao, Junchi and\n            Huang, Qiang and\n            Qian, Rui and\n            Mao, Xutao and\n            Cheng, Juntao and\n            Cui, Kangning and\n            Li, Yu and\n            Sun, Jingyu and\n            Hou, Yuchao},\n  title = {Auditing Provenance Sensitivity in {LLM} Agent Action Selection},\n  year = {2026},\n  url = {https://arxiv.org/abs/2607.20827v1},\n  eprint = {2607.20827},\n  archiveprefix = {arXiv},\n  version = {1},\n  note = {arXiv preprint, version 1},\n}\n",
+      "bibtex": "@misc{liao2026auditing,\n  author = {Liao, Junchi and\n            Huang, Qiang and\n            Qian, Rui and\n            Mao, Xutao and\n            Cheng, Juntao and\n            Cui, Kangning and\n            Li, Yu and\n            Sun, Jingyu and\n            Hou, Yuchao},\n  title = {Auditing Provenance Sensitivity in {LLM} Agent Action Selection},\n  year = {2026},\n  url = {https://arxiv.org/abs/2607.20827v2},\n  eprint = {2607.20827},\n  archiveprefix = {arXiv},\n  version = {2},\n  note = {arXiv preprint, version 2},\n}\n",
       "source": {
         "label": "arXiv",
-        "url": "https://arxiv.org/abs/2607.20827v1"
+        "url": "https://arxiv.org/abs/2607.20827v2"
       },
-      "note": "arXiv version 1; author list follows the Google Scholar record, confirmed by the site owner on 25 October 2026. The arXiv landing page currently lists only Junchi Liao.",
+      "note": "arXiv version 2; latest available on 1 December 2026.",
       "metadataSources": [
+        "https://arxiv.org/abs/2607.20827v2",
         "https://arxiv.org/abs/2607.20827v1",
         "https://arxiv.org/abs/2607.20827",
         "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=vzCZaIwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=vzCZaIwAAAAJ:l7t_Zn2s7bgC"
@@ -2056,20 +2057,14 @@
         },
         {
           "label": "PDF",
-          "href": "https://arxiv.org/pdf/2607.20827v1"
+          "href": "https://arxiv.org/pdf/2607.20827v2"
         }
       ],
       "verification": {
-        "checkedOn": "2026-10-25",
+        "checkedOn": "2026-12-01",
         "version": "arxiv-preprint",
-        "source": "https://arxiv.org/abs/2607.20827v1",
-        "corrections": [
-          {
-            "field": "author",
-            "reason": "The site owner confirmed the nine-author list on Google Scholar; it differs from the current arXiv landing-page metadata.",
-            "source": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=vzCZaIwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=vzCZaIwAAAAJ:l7t_Zn2s7bgC"
-          }
-        ]
+        "source": "https://arxiv.org/abs/2607.20827v2",
+        "note": "The latest arXiv version now lists the same nine authors previously confirmed by the site owner from Google Scholar."
       },
       "listing": {
         "venue": "Preprint · 2026",
@@ -2082,7 +2077,7 @@
           },
           {
             "label": "PDF",
-            "href": "https://arxiv.org/pdf/2607.20827v1"
+            "href": "https://arxiv.org/pdf/2607.20827v2"
           }
         ]
       }
@@ -2094,7 +2089,7 @@
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2606.00144v1"
       },
-      "note": "arXiv version 1; latest available on 25 October 2026.",
+      "note": "arXiv version 1; latest available on 1 December 2026.",
       "metadataSources": [
         "https://arxiv.org/abs/2606.00144v1",
         "https://arxiv.org/abs/2606.00144",
@@ -2111,7 +2106,7 @@
         }
       ],
       "verification": {
-        "checkedOn": "2026-10-25",
+        "checkedOn": "2026-12-01",
         "version": "arxiv-preprint",
         "source": "https://arxiv.org/abs/2606.00144v1"
       },
@@ -2138,7 +2133,7 @@
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2605.15397v1"
       },
-      "note": "arXiv version 1; latest available on 25 October 2026.",
+      "note": "arXiv version 1; latest available on 1 December 2026.",
       "metadataSources": [
         "https://arxiv.org/abs/2605.15397v1",
         "https://arxiv.org/abs/2605.15397",
@@ -2155,7 +2150,7 @@
         }
       ],
       "verification": {
-        "checkedOn": "2026-10-25",
+        "checkedOn": "2026-12-01",
         "version": "arxiv-preprint",
         "source": "https://arxiv.org/abs/2605.15397v1"
       },
@@ -2182,7 +2177,7 @@
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2605.12271v2"
       },
-      "note": "arXiv version 2; latest available on 25 October 2026.",
+      "note": "arXiv version 2; latest available on 1 December 2026.",
       "metadataSources": [
         "https://arxiv.org/abs/2605.12271v2",
         "https://arxiv.org/abs/2605.12271",
@@ -2203,7 +2198,7 @@
         }
       ],
       "verification": {
-        "checkedOn": "2026-10-25",
+        "checkedOn": "2026-12-01",
         "version": "arxiv-preprint",
         "source": "https://arxiv.org/abs/2605.12271v2"
       },
@@ -2234,7 +2229,7 @@
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2605.08314v1"
       },
-      "note": "arXiv version 1; latest available on 25 October 2026.",
+      "note": "arXiv version 1; latest available on 1 December 2026.",
       "metadataSources": [
         "https://arxiv.org/abs/2605.08314v1",
         "https://arxiv.org/abs/2605.08314",
@@ -2255,7 +2250,7 @@
         }
       ],
       "verification": {
-        "checkedOn": "2026-10-25",
+        "checkedOn": "2026-12-01",
         "version": "arxiv-preprint",
         "source": "https://arxiv.org/abs/2605.08314v1"
       },
@@ -2286,7 +2281,7 @@
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2507.08683v1"
       },
-      "note": "arXiv version 1; latest available on 25 October 2026.",
+      "note": "arXiv version 1; latest available on 1 December 2026.",
       "metadataSources": [
         "https://arxiv.org/abs/2507.08683v1",
         "https://arxiv.org/abs/2507.08683",
@@ -2303,7 +2298,7 @@
         }
       ],
       "verification": {
-        "checkedOn": "2026-10-25",
+        "checkedOn": "2026-12-01",
         "version": "arxiv-preprint",
         "source": "https://arxiv.org/abs/2507.08683v1"
       },
@@ -2576,12 +2571,336 @@
           }
         ]
       }
+    },
+    "paper-stablekl": {
+      "title": "The KL Divergence Is Never Negative, Except in PyTorch",
+      "bibtex": "@misc{yang2026stablekl,\n  author = {Yang, Zhen and\n            Tang, Wei and\n            Chen, Chu and\n            Qian, Rui and\n            Chen, Yixuan and\n            Yang, Fan and\n            Cui, Kangning},\n  title = {The {KL} Divergence Is Never Negative, Except in {PyTorch}},\n  year = {2026},\n  url = {https://arxiv.org/abs/2611.30835v1},\n  eprint = {2611.30835},\n  archiveprefix = {arXiv},\n  version = {1},\n  note = {arXiv preprint, version 1},\n}\n",
+      "source": {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2611.30835v1"
+      },
+      "note": "arXiv version 1; latest available on 1 December 2026.",
+      "metadataSources": [
+        "https://arxiv.org/abs/2611.30835v1",
+        "https://arxiv.org/abs/2611.30835",
+        "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=vzCZaIwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=vzCZaIwAAAAJ:BrmTIyaxlBUC"
+      ],
+      "resources": [
+        {
+          "label": "Preprint",
+          "href": "https://arxiv.org/abs/2611.30835"
+        },
+        {
+          "label": "PDF",
+          "href": "https://arxiv.org/pdf/2611.30835v1"
+        },
+        {
+          "label": "Code",
+          "href": "https://github.com/xi-xiaoran/stablekl"
+        }
+      ],
+      "verification": {
+        "checkedOn": "2026-12-01",
+        "version": "arxiv-preprint",
+        "source": "https://arxiv.org/abs/2611.30835v1"
+      },
+      "listing": {
+        "venue": "Preprint · 2026",
+        "year": 2026,
+        "kind": "preprint",
+        "resources": [
+          {
+            "label": "Preprint",
+            "href": "https://arxiv.org/abs/2611.30835"
+          },
+          {
+            "label": "PDF",
+            "href": "https://arxiv.org/pdf/2611.30835v1"
+          },
+          {
+            "label": "Code",
+            "href": "https://github.com/xi-xiaoran/stablekl"
+          }
+        ]
+      }
+    },
+    "paper-ultradiff": {
+      "title": "Diffusion Plug-in Priors for Self-Supervised Ultrasound Video Restoration",
+      "bibtex": "@misc{chen2026ultradiff,\n  author = {Chen, Chu and\n            He, Mingduo and\n            Li, Yining and\n            Wu, Yinhao and\n            Tang, Wei and\n            Luo, Yiwen and\n            Chen, Yixuan and\n            Cascarano, Pasquale and\n            Cui, Kangning},\n  title = {Diffusion Plug-in Priors for Self-Supervised Ultrasound Video Restoration},\n  year = {2026},\n  url = {https://arxiv.org/abs/2611.05206v3},\n  eprint = {2611.05206},\n  archiveprefix = {arXiv},\n  version = {3},\n  note = {arXiv preprint, version 3},\n}\n",
+      "source": {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2611.05206v3"
+      },
+      "note": "arXiv version 3; latest available on 1 December 2026.",
+      "metadataSources": [
+        "https://arxiv.org/abs/2611.05206v3",
+        "https://arxiv.org/abs/2611.05206",
+        "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=vzCZaIwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=vzCZaIwAAAAJ:eJXPG6dFmWUC"
+      ],
+      "resources": [
+        {
+          "label": "Preprint",
+          "href": "https://arxiv.org/abs/2611.05206"
+        },
+        {
+          "label": "PDF",
+          "href": "https://arxiv.org/pdf/2611.05206v3"
+        }
+      ],
+      "verification": {
+        "checkedOn": "2026-12-01",
+        "version": "arxiv-preprint",
+        "source": "https://arxiv.org/abs/2611.05206v3"
+      },
+      "listing": {
+        "venue": "Preprint · 2026",
+        "year": 2026,
+        "kind": "preprint",
+        "resources": [
+          {
+            "label": "Preprint",
+            "href": "https://arxiv.org/abs/2611.05206"
+          },
+          {
+            "label": "PDF",
+            "href": "https://arxiv.org/pdf/2611.05206v3"
+          }
+        ]
+      }
+    },
+    "paper-basiskv": {
+      "title": "BasisKV: Value Latents for Communication and Key Routing",
+      "bibtex": "@misc{zhang2026basiskv,\n  author = {Zhang, Lixun and\n            Shao, Zishan and\n            Cui, Kangning and\n            Liang, Yu and\n            Yang, Fan and\n            Chen, Yiran},\n  title = {{BasisKV}: Value Latents for Communication and Key Routing},\n  year = {2026},\n  url = {https://arxiv.org/abs/2611.02583v1},\n  eprint = {2611.02583},\n  archiveprefix = {arXiv},\n  version = {1},\n  note = {arXiv preprint, version 1},\n}\n",
+      "source": {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2611.02583v1"
+      },
+      "note": "arXiv version 1; latest available on 1 December 2026.",
+      "metadataSources": [
+        "https://arxiv.org/abs/2611.02583v1",
+        "https://arxiv.org/abs/2611.02583",
+        "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=vzCZaIwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=vzCZaIwAAAAJ:fQNAKQ3IYiAC"
+      ],
+      "resources": [
+        {
+          "label": "Preprint",
+          "href": "https://arxiv.org/abs/2611.02583"
+        },
+        {
+          "label": "PDF",
+          "href": "https://arxiv.org/pdf/2611.02583v1"
+        },
+        {
+          "label": "Code",
+          "href": "https://github.com/alexz949/BasisKV"
+        }
+      ],
+      "verification": {
+        "checkedOn": "2026-12-01",
+        "version": "arxiv-preprint",
+        "source": "https://arxiv.org/abs/2611.02583v1"
+      },
+      "listing": {
+        "venue": "Preprint · 2026",
+        "year": 2026,
+        "kind": "preprint",
+        "resources": [
+          {
+            "label": "Preprint",
+            "href": "https://arxiv.org/abs/2611.02583"
+          },
+          {
+            "label": "PDF",
+            "href": "https://arxiv.org/pdf/2611.02583v1"
+          },
+          {
+            "label": "Code",
+            "href": "https://github.com/alexz949/BasisKV"
+          }
+        ]
+      }
+    },
+    "paper-consequence-aware-reasoning": {
+      "title": "Not All Errors Are Equal: Consequence-Aware Reasoning Compute Allocation",
+      "bibtex": "@misc{he2026consequence,\n  author = {He, Liang and\n            Wen, Jingbo and\n            Wang, Haoyu and\n            He, Ziqi and\n            Chen, Yixiong and\n            Cui, Kangning and\n            Wang, Xilu},\n  title = {Not All Errors Are Equal: Consequence-Aware Reasoning Compute Allocation},\n  year = {2026},\n  url = {https://arxiv.org/abs/2606.04402v2},\n  eprint = {2606.04402},\n  archiveprefix = {arXiv},\n  version = {2},\n  note = {arXiv preprint, version 2},\n}\n",
+      "source": {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2606.04402v2"
+      },
+      "note": "arXiv version 2; latest available on 1 December 2026.",
+      "metadataSources": [
+        "https://arxiv.org/abs/2606.04402v2",
+        "https://arxiv.org/abs/2606.04402",
+        "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=vzCZaIwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=vzCZaIwAAAAJ:VOx2b1Wkg3QC"
+      ],
+      "resources": [
+        {
+          "label": "Preprint",
+          "href": "https://arxiv.org/abs/2606.04402"
+        },
+        {
+          "label": "PDF",
+          "href": "https://arxiv.org/pdf/2606.04402v2"
+        }
+      ],
+      "verification": {
+        "checkedOn": "2026-12-01",
+        "version": "arxiv-preprint",
+        "source": "https://arxiv.org/abs/2606.04402v2"
+      },
+      "listing": {
+        "venue": "Preprint · 2026",
+        "year": 2026,
+        "kind": "preprint",
+        "resources": [
+          {
+            "label": "Preprint",
+            "href": "https://arxiv.org/abs/2606.04402"
+          },
+          {
+            "label": "PDF",
+            "href": "https://arxiv.org/pdf/2606.04402v2"
+          }
+        ]
+      }
+    },
+    "paper-redistory": {
+      "title": "ReDiStory: Region-Disentangled Diffusion for Consistent Visual Story Generation",
+      "bibtex": "@misc{sarkar2026redistory,\n  author = {Sarkar, Ayushman and\n            Yu, Zhenyu and\n            Chen, Chu and\n            Tang, Wei and\n            Cui, Kangning and\n            Idris, Mohd Yamani Idna},\n  title = {{ReDiStory}: Region-Disentangled Diffusion for Consistent Visual Story Generation},\n  year = {2026},\n  url = {https://arxiv.org/abs/2602.01303v1},\n  eprint = {2602.01303},\n  archiveprefix = {arXiv},\n  version = {1},\n  note = {arXiv preprint, version 1},\n}\n",
+      "source": {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2602.01303v1"
+      },
+      "note": "arXiv version 1; latest available on 1 December 2026.",
+      "metadataSources": [
+        "https://arxiv.org/abs/2602.01303v1",
+        "https://arxiv.org/abs/2602.01303",
+        "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=vzCZaIwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=vzCZaIwAAAAJ:eflP2zaiRacC"
+      ],
+      "resources": [
+        {
+          "label": "Preprint",
+          "href": "https://arxiv.org/abs/2602.01303"
+        },
+        {
+          "label": "PDF",
+          "href": "https://arxiv.org/pdf/2602.01303v1"
+        }
+      ],
+      "verification": {
+        "checkedOn": "2026-12-01",
+        "version": "arxiv-preprint",
+        "source": "https://arxiv.org/abs/2602.01303v1"
+      },
+      "listing": {
+        "venue": "Preprint · 2026",
+        "year": 2026,
+        "kind": "preprint",
+        "resources": [
+          {
+            "label": "Preprint",
+            "href": "https://arxiv.org/abs/2602.01303"
+          },
+          {
+            "label": "PDF",
+            "href": "https://arxiv.org/pdf/2602.01303v1"
+          }
+        ]
+      }
+    },
+    "paper-storystate": {
+      "title": "StoryState: Agent-Based State Control for Consistent and Editable Storybooks",
+      "bibtex": "@misc{sarkar2026storystate,\n  author = {Sarkar, Ayushman and\n            Yu, Zhenyu and\n            Tang, Wei and\n            Chen, Chu and\n            Cui, Kangning and\n            Idris, Mohd Yamani Idna},\n  title = {{StoryState}: Agent-Based State Control for Consistent and Editable Storybooks},\n  year = {2026},\n  url = {https://arxiv.org/abs/2602.01305v1},\n  eprint = {2602.01305},\n  archiveprefix = {arXiv},\n  version = {1},\n  note = {arXiv preprint, version 1},\n}\n",
+      "source": {
+        "label": "arXiv",
+        "url": "https://arxiv.org/abs/2602.01305v1"
+      },
+      "note": "arXiv version 1; latest available on 1 December 2026.",
+      "metadataSources": [
+        "https://arxiv.org/abs/2602.01305v1",
+        "https://arxiv.org/abs/2602.01305",
+        "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=vzCZaIwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=vzCZaIwAAAAJ:D_sINldO8mEC"
+      ],
+      "resources": [
+        {
+          "label": "Preprint",
+          "href": "https://arxiv.org/abs/2602.01305"
+        },
+        {
+          "label": "PDF",
+          "href": "https://arxiv.org/pdf/2602.01305v1"
+        }
+      ],
+      "verification": {
+        "checkedOn": "2026-12-01",
+        "version": "arxiv-preprint",
+        "source": "https://arxiv.org/abs/2602.01305v1"
+      },
+      "listing": {
+        "venue": "Preprint · 2026",
+        "year": 2026,
+        "kind": "preprint",
+        "resources": [
+          {
+            "label": "Preprint",
+            "href": "https://arxiv.org/abs/2602.01305"
+          },
+          {
+            "label": "PDF",
+            "href": "https://arxiv.org/pdf/2602.01305v1"
+          }
+        ]
+      }
+    },
+    "paper-cotton-jassid-phenotyping": {
+      "title": "UAV-Based Digital Phenotyping for Quantification of Cotton Jassid (Amrasca biguttula) Injury and Identification of Putatively Resistant Cotton Lines",
+      "bibtex": "@article{bauer2026cottonjassid,\n  author = {Bauer, Matthew C. and\n            Wang, Rui-Feng and\n            Beffart Schardong, Iago and\n            Somala, Rama Vamsi and\n            Xu, Mingrui and\n            Wan, Samantha J. and\n            Cui, Kangning and\n            Campbell, B. Todd and\n            Sansbury, Sarah H. and\n            Paterson, Andrew H. and\n            Roberts, Phillip M. and\n            Li, Changying and\n            Esquivel, Isaac L. and\n            Taylor, Sally V. and\n            Jones, Don C. and\n            Chee, Peng W.},\n  title = {{UAV}-Based Digital Phenotyping for Quantification of Cotton Jassid ({Amrasca} biguttula) Injury and Identification of Putatively Resistant Cotton Lines},\n  journal = {Agriculture},\n  year = {2026},\n  volume = {16},\n  number = {21},\n  pages = {2315},\n  publisher = {MDPI AG},\n  month = {October},\n  doi = {10.3390/agriculture16212315},\n  url = {https://doi.org/10.3390/agriculture16212315},\n}\n",
+      "source": {
+        "label": "Publisher",
+        "url": "https://doi.org/10.3390/agriculture16212315"
+      },
+      "note": "",
+      "metadataSources": [
+        "https://api.crossref.org/works/10.3390/agriculture16212315",
+        "https://www.mdpi.com/2077-0472/16/21/2315",
+        "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=vzCZaIwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=vzCZaIwAAAAJ:tOudhMTPpwUC"
+      ],
+      "resources": [
+        {
+          "label": "Paper",
+          "href": "https://doi.org/10.3390/agriculture16212315"
+        },
+        {
+          "label": "PDF",
+          "href": "https://www.mdpi.com/2077-0472/16/21/2315/pdf"
+        }
+      ],
+      "verification": {
+        "checkedOn": "2026-12-01",
+        "version": "version-of-record",
+        "source": "https://api.crossref.org/works/10.3390/agriculture16212315"
+      },
+      "listing": {
+        "venue": "Agriculture'26",
+        "year": 2026,
+        "kind": "published",
+        "resources": [
+          {
+            "label": "Paper",
+            "href": "https://doi.org/10.3390/agriculture16212315"
+          },
+          {
+            "label": "PDF",
+            "href": "https://www.mdpi.com/2077-0472/16/21/2315/pdf"
+          }
+        ]
+      }
     }
   },
   "scholarImport": {
     "profile": "https://scholar.google.com/citations?user=vzCZaIwAAAAJ&hl=en",
-    "checkedOn": "2026-10-25",
-    "recordCount": 50,
+    "checkedOn": "2026-12-01",
+    "recordCount": 57,
     "records": [
       {
         "scholarId": "vzCZaIwAAAAJ:p2g8aNsByqUC",
@@ -2598,6 +2917,38 @@
         "scholarYear": "2026",
         "kind": "published",
         "publicationId": "paper-ecg-horizons-neurips"
+      },
+      {
+        "scholarId": "vzCZaIwAAAAJ:BrmTIyaxlBUC",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=vzCZaIwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=vzCZaIwAAAAJ:BrmTIyaxlBUC",
+        "title": "The KL Divergence Is Never Negative, Except in PyTorch",
+        "scholarYear": "2026",
+        "kind": "preprint",
+        "publicationId": "paper-stablekl"
+      },
+      {
+        "scholarId": "vzCZaIwAAAAJ:eJXPG6dFmWUC",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=vzCZaIwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=vzCZaIwAAAAJ:eJXPG6dFmWUC",
+        "title": "Diffusion Plug-in Priors for Self-Supervised Ultrasound Video Restoration",
+        "scholarYear": "2026",
+        "kind": "preprint",
+        "publicationId": "paper-ultradiff"
+      },
+      {
+        "scholarId": "vzCZaIwAAAAJ:fQNAKQ3IYiAC",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=vzCZaIwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=vzCZaIwAAAAJ:fQNAKQ3IYiAC",
+        "title": "BasisKV: Value Latents for Communication and Key Routing",
+        "scholarYear": "2026",
+        "kind": "preprint",
+        "publicationId": "paper-basiskv"
+      },
+      {
+        "scholarId": "vzCZaIwAAAAJ:tOudhMTPpwUC",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=vzCZaIwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=vzCZaIwAAAAJ:tOudhMTPpwUC",
+        "title": "UAV-Based Digital Phenotyping for Quantification of Cotton Jassid (Amrasca biguttula) Injury and Identification of Putatively Resistant Cotton Lines",
+        "scholarYear": "2026",
+        "kind": "published",
+        "publicationId": "paper-cotton-jassid-phenotyping"
       },
       {
         "scholarId": "vzCZaIwAAAAJ:K3LRdlH-MEoC",
@@ -2688,6 +3039,14 @@
         "publicationId": "paper-help-icmr"
       },
       {
+        "scholarId": "vzCZaIwAAAAJ:VOx2b1Wkg3QC",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=vzCZaIwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=vzCZaIwAAAAJ:VOx2b1Wkg3QC",
+        "title": "Not all errors are equal: Consequence-aware reasoning compute allocation",
+        "scholarYear": "2026",
+        "kind": "preprint",
+        "publicationId": "paper-consequence-aware-reasoning"
+      },
+      {
         "scholarId": "vzCZaIwAAAAJ:P5F9QuxV20EC",
         "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=vzCZaIwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=vzCZaIwAAAAJ:P5F9QuxV20EC",
         "title": "BudgetDraft: Acceptance-Aware Multi-View Training for Sparse-KV Speculative Decoding",
@@ -2742,6 +3101,22 @@
         "scholarYear": "2026",
         "kind": "published",
         "publicationId": "paper-seaf-net"
+      },
+      {
+        "scholarId": "vzCZaIwAAAAJ:eflP2zaiRacC",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=vzCZaIwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=vzCZaIwAAAAJ:eflP2zaiRacC",
+        "title": "ReDiStory: Region-Disentangled Diffusion for Consistent Visual Story Generation",
+        "scholarYear": "2026",
+        "kind": "preprint",
+        "publicationId": "paper-redistory"
+      },
+      {
+        "scholarId": "vzCZaIwAAAAJ:D_sINldO8mEC",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=vzCZaIwAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=vzCZaIwAAAAJ:D_sINldO8mEC",
+        "title": "StoryState: Agent-Based State Control for Consistent and Editable Storybooks",
+        "scholarYear": "2026",
+        "kind": "preprint",
+        "publicationId": "paper-storystate"
       },
       {
         "scholarId": "vzCZaIwAAAAJ:dhFuZR0502QC",
@@ -2992,11 +3367,13 @@
         {
           "title": "Compression & efficient inference",
           "ids": [
+            "paper-basiskv",
             "paper-post-compression-recovery",
             "paper-branch-space-quantization",
             "paper-provider-routing",
             "paper-lowrankarena-neurips",
             "paper-visual-token-compression",
+            "paper-consequence-aware-reasoning",
             "paper-budgetdraft",
             "paper-flashsvd"
           ]
@@ -3005,11 +3382,14 @@
           "title": "Reliability, agents & representations",
           "ids": [
             "paper-foveagate-aaai",
+            "paper-stablekl",
             "paper-dpq-emnlp",
             "paper-execution-gating",
             "paper-provenance-audit",
             "paper-decodeshare-icml",
-            "paper-visual-generation"
+            "paper-visual-generation",
+            "paper-redistory",
+            "paper-storystate"
           ]
         },
         {
@@ -3059,6 +3439,7 @@
         {
           "title": "Agriculture & biodiversity",
           "ids": [
+            "paper-cotton-jassid-phenotyping",
             "paper-agriculture-forestry",
             "paper-jassidnet",
             "paper-biomoth",
@@ -3076,6 +3457,7 @@
         {
           "title": "Cardiac images & signals",
           "ids": [
+            "paper-ultradiff",
             "paper-ecg-horizons-neurips",
             "paper-cardiac-phase",
             "paper-blind-ultrasound",
