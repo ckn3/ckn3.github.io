@@ -51,8 +51,10 @@ document.addEventListener('DOMContentLoaded', function () {
         text.value = citation.bibtex;
         text.scrollTop = 0;
         var source = dialog.querySelector('.citation-source');
-        source.href = citation.source;
-        source.textContent = citation.label + ' record ↗';
+        source.hidden = !citation.source;
+        if (citation.source) source.href = citation.source;
+        else source.removeAttribute('href');
+        source.textContent = citation.source ? citation.label + ' record ↗' : '';
         status.textContent = '';
         copy.disabled = false;
         // The underlying publication dialog may have made body siblings inert.

@@ -26,7 +26,7 @@ export function publicationSchema(citations) {
                 '@type': 'ScholarlyArticle',
                 '@id': `https://ckn3.github.io/publications.html#${id}`,
                 name: citation.title,
-                url: fields.url,
+                url: citation.source.public === false ? `https://ckn3.github.io/publications.html#${id}` : fields.url,
                 author: authors.map(name => ({ '@type': 'Person', name })),
                 datePublished: String(year),
                 ...(venue ? { isPartOf: { '@type': fields.journal ? 'Periodical' : 'CreativeWork', name: plainBibtex(venue) } } : {}),

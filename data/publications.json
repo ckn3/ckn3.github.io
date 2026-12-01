@@ -2489,43 +2489,32 @@
       "bibtex": "@inproceedings{guo2027memory,\n  author = {Guo, Ziteng and\n            Liu, Qi and\n            Liu, Shujun and\n            Liu, Meng and\n            Cui, Kangning and\n            Yu, Shengju and\n            Han, Renda and\n            Hu, Dayu and\n            Guan, Renxiang},\n  title = {Memory-Guided Continual Multi-View Clustering for Remote Sensing Data},\n  booktitle = {AAAI Conference on Artificial Intelligence},\n  year = {2027},\n  url = {https://openreview.net/forum?id=4WBHLctnUf},\n  note = {Accepted conference paper},\n}\n",
       "source": {
         "label": "OpenReview",
-        "url": "https://openreview.net/forum?id=4WBHLctnUf"
+        "url": "https://openreview.net/forum?id=4WBHLctnUf",
+        "public": false
       },
       "note": "Accepted at AAAI 2027.",
       "metadataSources": [
         "https://openreview.net/forum?id=4WBHLctnUf"
       ],
-      "resources": [
-        {
-          "label": "Paper",
-          "href": "https://openreview.net/forum?id=4WBHLctnUf"
-        },
-        {
-          "label": "PDF",
-          "href": "https://openreview.net/pdf?id=4WBHLctnUf"
-        }
-      ],
+      "resources": [],
       "verification": {
         "checkedOn": "2026-12-01",
         "version": "accepted-conference-paper",
         "source": "https://openreview.net/forum?id=4WBHLctnUf",
         "method": "author-confirmed",
-        "note": "Title, author order, OpenReview links, and AAAI 2027 acceptance supplied by Kangning Cui on 2026-12-01. The OpenReview record could not be independently read."
+        "note": "Title, author order, and AAAI 2027 acceptance supplied by Kangning Cui on 2026-12-01. Anonymous browser checks confirmed that the forum requires login and the PDF returns HTTP 403. Public access links are withheld until a publicly readable version is available.",
+        "access": {
+          "checkedOn": "2026-12-01",
+          "anonymous": "restricted",
+          "forum": "redirects to login after browser verification",
+          "pdf": "HTTP 403: Access to this page is restricted"
+        }
       },
       "listing": {
         "venue": "AAAI'27 · Accepted",
         "year": 2027,
         "kind": "published",
-        "resources": [
-          {
-            "label": "Paper",
-            "href": "https://openreview.net/forum?id=4WBHLctnUf"
-          },
-          {
-            "label": "PDF",
-            "href": "https://openreview.net/pdf?id=4WBHLctnUf"
-          }
-        ]
+        "resources": []
       }
     },
     "paper-foveagate-aaai": {
@@ -2533,43 +2522,32 @@
       "bibtex": "@inproceedings{li2027foveagate,\n  author = {Li, Jingqiao and\n            Chen, Yixuan and\n            Cui, Kangning and\n            Wang, Yujiang and\n            Belgrave, Danielle and\n            Clifton, Lei and\n            Clifton, David A. and\n            Shang, Li},\n  title = {{FoveaGate}: Position-Selective Distillation from Regional Views for Fine-Grained Visual Perception},\n  booktitle = {AAAI Conference on Artificial Intelligence},\n  year = {2027},\n  url = {https://openreview.net/forum?id=qyPA1BMHxy},\n  note = {Accepted conference paper},\n}\n",
       "source": {
         "label": "OpenReview",
-        "url": "https://openreview.net/forum?id=qyPA1BMHxy"
+        "url": "https://openreview.net/forum?id=qyPA1BMHxy",
+        "public": false
       },
       "note": "Accepted at AAAI 2027.",
       "metadataSources": [
         "https://openreview.net/forum?id=qyPA1BMHxy"
       ],
-      "resources": [
-        {
-          "label": "Paper",
-          "href": "https://openreview.net/forum?id=qyPA1BMHxy"
-        },
-        {
-          "label": "PDF",
-          "href": "https://openreview.net/pdf?id=qyPA1BMHxy"
-        }
-      ],
+      "resources": [],
       "verification": {
         "checkedOn": "2026-12-01",
         "version": "accepted-conference-paper",
         "source": "https://openreview.net/forum?id=qyPA1BMHxy",
         "method": "author-confirmed",
-        "note": "Title, author order, OpenReview links, and AAAI 2027 acceptance supplied by Kangning Cui on 2026-12-01. The OpenReview record could not be independently read."
+        "note": "Title, author order, and AAAI 2027 acceptance supplied by Kangning Cui on 2026-12-01. Anonymous browser checks confirmed that the forum requires login and the PDF returns HTTP 403. Public access links are withheld until a publicly readable version is available.",
+        "access": {
+          "checkedOn": "2026-12-01",
+          "anonymous": "restricted",
+          "forum": "redirects to login after browser verification",
+          "pdf": "HTTP 403: Access to this page is restricted"
+        }
       },
       "listing": {
         "venue": "AAAI'27 · Accepted",
         "year": 2027,
         "kind": "published",
-        "resources": [
-          {
-            "label": "Paper",
-            "href": "https://openreview.net/forum?id=qyPA1BMHxy"
-          },
-          {
-            "label": "PDF",
-            "href": "https://openreview.net/pdf?id=qyPA1BMHxy"
-          }
-        ]
+        "resources": []
       }
     },
     "paper-stablekl": {

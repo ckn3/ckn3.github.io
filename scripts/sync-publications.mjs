@@ -11,7 +11,8 @@ const escape = value => String(value).replace(/[&<>"']/g, char => ({ '&': '&amp;
 function renderCitation(id, variant = 'badge-chip') {
     const citation = data.citations[id];
     assert.ok(citation?.bibtex && citation.source?.url, `Missing citation: ${id}`);
-    return `<details class="citation-details" data-citation-id="${escape(id)}" data-title="${escape(citation.title)}" data-source="${escape(citation.source.url)}" data-source-label="${escape(citation.source.label)}" data-note="${escape(citation.note)}"><summary class="${variant}" aria-label="View BibTeX citation: ${escape(citation.title)}">BibTeX</summary><pre><code>${escape(citation.bibtex.trim())}</code></pre></details>`;
+    const publicSource = citation.source.public === false ? '' : citation.source.url;
+    return `<details class="citation-details" data-citation-id="${escape(id)}" data-title="${escape(citation.title)}" data-source="${escape(publicSource)}" data-source-label="${escape(citation.source.label)}" data-note="${escape(citation.note)}"><summary class="${variant}" aria-label="View BibTeX citation: ${escape(citation.title)}">BibTeX</summary><pre><code>${escape(citation.bibtex.trim())}</code></pre></details>`;
 }
 
 function renderPaper(paper, section) {
