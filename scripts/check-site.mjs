@@ -42,7 +42,7 @@ for (const [file, source] of html) {
 
 const home = html.get('index.html');
 const news = home.slice(home.indexOf('aria-labelledby="news"'), home.indexOf('<details class="text-disclosure news-archive"'));
-assert.equal((news.match(/class="news-card"/g) || []).length, 2);
+assert.equal((news.match(/class="news-card"/g) || []).length, 3);
 assert.ok(home.indexOf('id="featured-research"') < home.indexOf('id="news"'));
 assert.ok(home.indexOf('id="featured-research"') < home.indexOf('id="positions"'));
 assert.match(home, /class="hero-role"><strong>Assistant Professor of Data Science<\/strong>/);
