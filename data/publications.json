@@ -15,9 +15,20 @@
     "Detection and Geographic Localization of Natural Objects in the Wild: A Case Study on Palms": "Palms are ecologically and economically indicators of tropical forest health, biodiversity, and human impact that support local economies and global forest product supply chains. While palm detection in plantations is well-studied, efforts to map naturally occurring palms in dense forests remain limited by overlapping crowns, uneven shading, and heterogeneous landscapes. We develop PRISM (Processing, Inference, Segmentation, and Mapping), a flexible pipeline for detecting and localizing palms in dense tropical forests using large orthomosaic images. Orthomosaics are created from thousands of aerial images and spanning several to hundreds of gigabytes. Our contributions are threefold. First, we construct a large UAV-derived orthomosaic dataset collected across 21 ecologically diverse sites in western Ecuador, annotated with 8,830 bounding boxes and 5,026 palm center points. Second, we evaluate multiple state-of-the-art object detectors based on efficiency and performance, integrating zero-shot SAM 2 as the segmentation backbone, and refining the results for precise geographic mapping. Third, we apply calibration methods to align confidence scores with IoU and explore saliency maps for feature explainability. Though optimized for palms, PRISM is adaptable for identifying other natural objects, such as eastern white pines. Future work will explore transfer learning for lower-resolution datasets (0.5–1m). Data and code can be found at github.com/Zippppo/PRISM.",
     "Bilateral Signal Warping for Left Ventricular Hypertrophy Diagnosis": "Left Ventricular Hypertrophy (LVH) is a major cardiovascular risk factor, linked to heart failure, arrhythmia, and sudden cardiac death, often resulting from chronic stress like hypertension. Electrocardiography (ECG), while varying in sensitivity, is widely accessible and cost-effective for detecting LVH-related morphological changes. This work introduces a bilateral signal warping (BSW) approach to improve ECG-based LVH diagnosis. Our method creates a library of heartbeat prototypes from patients with consistent ECG patterns. After preprocessing to eliminate baseline wander and detect R peaks, we apply BSW to cluster heartbeats, generating prototypes for both normal and LVH classes. We compare each new record to these references to support diagnosis. Experimental results show promising potential for practical application in clinical settings.",
     "Optimized Hard Exudate Detection with Supervised Contrastive Learning": "Diabetic retinopathy (DR) is a leading global cause of blindness. Early detection of hard exudates plays a crucial role in identifying DR, which aids in treating diabetes and preventing vision loss. However, the unique characteristics of hard exudates, ranging from their inconsistent shapes to indistinct boundaries, pose significant challenges to existing segmentation techniques. To address these issues, we present a novel supervised contrastive learning framework to optimize hard exudate segmentation. Specifically, we introduce a patch-wise density contrasting scheme to distinguish between areas with varying lesion concentrations, and therefore improve the model’s proficiency in segmenting small lesions. To handle the ambiguous boundaries, we develop a discriminative edge inspection module to dynamically analyze the pixels that lie around the boundaries and accurately delineate the exudates. Upon evaluation using the IDRiD dataset and comparison with state-of-the-art frameworks, our method exhibits its effectiveness and shows potential for computer-assisted hard exudate detection. The code to replicate experiments is available at github.com/wetang7/HECL/.",
-    "Unsupervised Spatial-spectral Hyperspectral Image Reconstruction and Clustering with Diffusion Geometry": "Hyperspectral images, which store a hundred or more spectral bands of reflectance, have become an important data source in natural and social sciences. They are often generated in large quantities at a relatively coarse spatial resolution, motivating unsupervised machine learning algorithms that incorporate known structure in hyperspectral imagery. This work introduces the Spatial-Spectral Image Reconstruction and Clustering with Diffusion Geometry (DSIRC) algorithm for partitioning highly mixed hyperspectral images. DSIRC reduces measurement noise through a shape-adaptive reconstruction procedure that uses spectrally correlated pixels within a data-adaptive spatial neighborhood. It then locates high-density, high-purity pixels that are far in diffusion distance from one another and treats these as cluster exemplars. Non-modal pixels are assigned labels through diffusion-distance nearest-neighbor propagation. Strong numerical results indicate that incorporating spatial information through image reconstruction substantially improves pixel-wise clustering performance."
+    "Unsupervised Spatial-spectral Hyperspectral Image Reconstruction and Clustering with Diffusion Geometry": "Hyperspectral images, which store a hundred or more spectral bands of reflectance, have become an important data source in natural and social sciences. They are often generated in large quantities at a relatively coarse spatial resolution, motivating unsupervised machine learning algorithms that incorporate known structure in hyperspectral imagery. This work introduces the Spatial-Spectral Image Reconstruction and Clustering with Diffusion Geometry (DSIRC) algorithm for partitioning highly mixed hyperspectral images. DSIRC reduces measurement noise through a shape-adaptive reconstruction procedure that uses spectrally correlated pixels within a data-adaptive spatial neighborhood. It then locates high-density, high-purity pixels that are far in diffusion distance from one another and treats these as cluster exemplars. Non-modal pixels are assigned labels through diffusion-distance nearest-neighbor propagation. Strong numerical results indicate that incorporating spatial information through image reconstruction substantially improves pixel-wise clustering performance.",
+    "ELDOR: A Dataset and Benchmark for Illegal Gold Mining in the Amazon Rainforest": "Small mining sites in the Amazon can be difficult to see in satellite images. ELDOR pairs high-resolution drone imagery covering more than 2,500 hectares with pixel-level annotations of mining activity and the surrounding landscape. Researchers can use the same labels to compare models that map individual pixels, identify multiple land-cover classes in an image, or recognize those classes from text prompts. Across four tasks, models often miss small mining structures and struggle to distinguish stages of forest recovery. An interactive explorer lets researchers inspect the imagery, annotations, and model predictions together."
   },
   "featured": [
+    {
+      "id": "paper-eldor",
+      "theme": "Geospatial AI",
+      "heading": "Mapping illegal gold mining in the Amazon",
+      "authorRole": "Sole first author · Co-corresponding author",
+      "contribution": "ELDOR pairs drone imagery of more than 2,500 hectares with detailed land-cover labels. Researchers can test whether models spot small mining sites that satellite images miss and distinguish stages of forest recovery.",
+      "project": {
+        "href": "projects/geospatial-ai.html#eldor"
+      }
+    },
     {
       "id": "paper-lowrankarena-neurips",
       "theme": "Efficient & Reliable ML",
@@ -25,7 +36,7 @@
       "authorRole": "Co-first author",
       "contribution": "LowRankArena shows that fewer parameters do not always mean faster inference. By exposing trade-offs between model quality, memory, and latency, it helps researchers judge whether compression delivers useful savings under real deployment constraints.",
       "project": {
-        "href": "projects/efficient-llm.html"
+        "href": "projects/efficient-llm.html#evaluation"
       }
     },
     {
@@ -38,17 +49,7 @@
       "authorRole": "Co-first and corresponding author",
       "contribution": "Where palms grow matters for understanding tropical forests and planning conservation. PRISM and PalmDSNet make those spatial patterns measurable from aerial imagery, connecting individual-tree mapping with ecological monitoring across diverse forest landscapes.",
       "project": {
-        "href": "projects/geospatial-ai.html"
-      }
-    },
-    {
-      "id": "paper-ecg-horizons-neurips",
-      "theme": "Medical AI",
-      "heading": "Extending the reach of ECG models",
-      "authorRole": "Co-author",
-      "contribution": "Longer ECG recordings contain temporal context that short-clip models cannot combine on their own. Our work makes that context usable while retaining pretrained backbones, extending the value of existing models without full retraining.",
-      "project": {
-        "href": "projects/medical-ai.html"
+        "href": "projects/geospatial-ai.html#prism"
       }
     }
   ],
@@ -156,6 +157,41 @@
       }
     ],
     "conferences": [
+      {
+        "id": "paper-eldor",
+        "kind": "conference",
+        "highlight": "primary",
+        "image": {
+          "src": "figures/publications/cui2027eldor.webp",
+          "width": 2030,
+          "height": 601,
+          "alt": "An Amazon gold mining site in Sentinel-2, Planet and drone imagery alongside the ELDOR land-cover labels."
+        },
+        "title": "ELDOR: A Dataset and Benchmark for Illegal Gold Mining in the Amazon Rainforest",
+        "venue": "[ICLR'27, Accepted]",
+        "badges": [
+          {
+            "label": "Preprint",
+            "href": "https://arxiv.org/abs/2605.15397"
+          },
+          {
+            "label": "PDF (preprint)",
+            "href": "https://arxiv.org/pdf/2605.15397"
+          },
+          {
+            "label": "Code",
+            "href": "https://github.com/ckn3/GoldMiningMDD"
+          },
+          {
+            "label": "Dataset",
+            "href": "https://huggingface.co/datasets/IRSC/ELDOR"
+          },
+          {
+            "label": "Checkpoints",
+            "href": "https://huggingface.co/IRSC/ELDOR-checkpoints"
+          }
+        ]
+      },
       {
         "id": "paper-lowrankarena-neurips",
         "kind": "conference",
@@ -320,41 +356,6 @@
           {
             "label": "Code",
             "href": "https://github.com/yidimopozhibai/Noise-Suppressed-Query-Retrieval"
-          }
-        ]
-      },
-      {
-        "id": "paper-cardiac-phase",
-        "kind": "conference",
-        "highlight": "collaborative",
-        "image": {
-          "src": "figures/publications/yang2025miccai.webp",
-          "width": 917,
-          "height": 526,
-          "alt": "Cardiac motion profiling: an ultrasound reconstruction model separates static structure from motion and identifies end-diastole and end-systole along a latent trajectory"
-        },
-        "title": "Latent Motion Profiling for Annotation-free Cardiac Phase Detection in Adult and Fetal Echocardiography Videos",
-        "venue": "[MICCAI'25, Oral]",
-        "authorsHtml": "Yingyu Yang, Qianye Yang, <span class=\"main-author\">Kangning Cui</span>, Can Peng, Elena D'Alberti, Netzahualcoyotl Hernandez-Cruz, Olga Patey, Aris Papageorghiou, and Alison Noble",
-        "badges": [
-          {
-            "label": "Top 2.1%"
-          },
-          {
-            "label": "Paper",
-            "href": "https://link.springer.com/chapter/10.1007/978-3-032-05185-1_31"
-          },
-          {
-            "label": "PDF (preprint)",
-            "href": "https://arxiv.org/pdf/2507.05154"
-          },
-          {
-            "label": "Preprint",
-            "href": "https://arxiv.org/abs/2507.05154"
-          },
-          {
-            "label": "Code",
-            "href": "https://github.com/YingyuYyy/CardiacPhase"
           }
         ]
       },
@@ -1862,12 +1863,12 @@
     },
     "paper-branch-space-quantization": {
       "title": "Joint Branch-Space Transform Coding for Diffusion Activation Quantization with Classifier-Free Guidance",
-      "bibtex": "@misc{jiang2026joint,\n  author = {Jiang, Mingrun and\n            Liu, Yuejia and\n            Shao, Zishan and\n            Jiang, Ting and\n            Wang, Qinsi and\n            Ye, Hancheng and\n            Wang, Yixiao and\n            Wang, Rui-Feng and\n            Cui, Kangning and\n            Chen, Yixuan and\n            Yang, Fan and\n            Cheng, Xiang and\n            Li, Hai and\n            Chen, Yiran},\n  title = {Joint Branch-Space Transform Coding for Diffusion Activation Quantization with Classifier-Free Guidance},\n  year = {2026},\n  url = {https://arxiv.org/abs/2610.00930v1},\n  eprint = {2610.00930},\n  archiveprefix = {arXiv},\n  version = {1},\n  note = {arXiv preprint, version 1},\n}\n",
+      "bibtex": "@inproceedings{jiang2027joint,\n  author = {Jiang, Mingrun and\n            Liu, Yuejia and\n            Shao, Zishan and\n            Jiang, Ting and\n            Wang, Qinsi and\n            Ye, Hancheng and\n            Wang, Yixiao and\n            Wang, Rui-Feng and\n            Cui, Kangning and\n            Chen, Yixuan and\n            Yang, Fan and\n            Cheng, Xiang and\n            Li, Hai and\n            Chen, Yiran},\n  title = {Joint Branch-Space Transform Coding for Diffusion Activation Quantization with Classifier-Free Guidance},\n  booktitle = {International Conference on Learning Representations},\n  year = {2027},\n  url = {https://arxiv.org/abs/2610.00930},\n  note = {Accepted conference paper},\n}\n",
       "source": {
         "label": "arXiv",
-        "url": "https://arxiv.org/abs/2610.00930v1"
+        "url": "https://arxiv.org/abs/2610.00930"
       },
-      "note": "arXiv version 1; latest available on 1 December 2026.",
+      "note": "Accepted at ICLR 2027. The link points to the arXiv preprint.",
       "metadataSources": [
         "https://arxiv.org/abs/2610.00930v1",
         "https://arxiv.org/abs/2610.00930",
@@ -1879,27 +1880,29 @@
           "href": "https://arxiv.org/abs/2610.00930"
         },
         {
-          "label": "PDF",
-          "href": "https://arxiv.org/pdf/2610.00930v1"
+          "label": "PDF (preprint)",
+          "href": "https://arxiv.org/pdf/2610.00930"
         }
       ],
       "verification": {
-        "checkedOn": "2026-12-01",
-        "version": "arxiv-preprint",
-        "source": "https://arxiv.org/abs/2610.00930v1"
+        "checkedOn": "2026-12-17",
+        "version": "accepted-conference-paper",
+        "source": "https://arxiv.org/abs/2610.00930",
+        "method": "author-confirmed",
+        "note": "ICLR 2027 acceptance confirmed by Kangning Cui. Title and author order verified against the public arXiv preprint."
       },
       "listing": {
-        "venue": "Preprint · 2026",
-        "year": 2026,
-        "kind": "preprint",
+        "venue": "ICLR'27 · Accepted",
+        "year": 2027,
+        "kind": "published",
         "resources": [
           {
             "label": "Preprint",
             "href": "https://arxiv.org/abs/2610.00930"
           },
           {
-            "label": "PDF",
-            "href": "https://arxiv.org/pdf/2610.00930v1"
+            "label": "PDF (preprint)",
+            "href": "https://arxiv.org/pdf/2610.00930"
           }
         ]
       }
@@ -2128,12 +2131,12 @@
     },
     "paper-eldor": {
       "title": "ELDOR: A Dataset and Benchmark for Illegal Gold Mining in the Amazon Rainforest",
-      "bibtex": "@misc{cui2026eldor,\n  author = {Cui, Kangning and\n            Bohara, Surendra and\n            Prasai, Suraj and\n            Shao, Zishan and\n            Tang, Wei and\n            Pillaca, Martin and\n            Flores, Edwin and\n            Yang, Zhen and\n            Larsen, Gregory and\n            Dethier, Evan and\n            Lutz, David and\n            Morel, Jean-Michel and\n            Silman, Miles and\n            Pauca, Victor and\n            Yang, Fan},\n  title = {{ELDOR}: A Dataset and Benchmark for Illegal Gold Mining in the {Amazon} Rainforest},\n  year = {2026},\n  url = {https://arxiv.org/abs/2605.15397v1},\n  eprint = {2605.15397},\n  archiveprefix = {arXiv},\n  version = {1},\n  note = {arXiv preprint, version 1},\n}\n",
+      "bibtex": "@inproceedings{cui2027eldor,\n  author = {Cui, Kangning and\n            Bohara, Surendra and\n            Prasai, Suraj and\n            Shao, Zishan and\n            Tang, Wei and\n            Pillaca, Martin and\n            Flores, Edwin and\n            Yang, Zhen and\n            Larsen, Gregory and\n            Dethier, Evan and\n            Lutz, David and\n            Morel, Jean-Michel and\n            Silman, Miles and\n            Pauca, Victor and\n            Yang, Fan},\n  title = {{ELDOR}: A Dataset and Benchmark for Illegal Gold Mining in the {Amazon} Rainforest},\n  booktitle = {International Conference on Learning Representations},\n  year = {2027},\n  url = {https://arxiv.org/abs/2605.15397},\n  note = {Accepted conference paper},\n}\n",
       "source": {
         "label": "arXiv",
-        "url": "https://arxiv.org/abs/2605.15397v1"
+        "url": "https://arxiv.org/abs/2605.15397"
       },
-      "note": "arXiv version 1; latest available on 1 December 2026.",
+      "note": "Accepted at ICLR 2027. The link points to the arXiv preprint.",
       "metadataSources": [
         "https://arxiv.org/abs/2605.15397v1",
         "https://arxiv.org/abs/2605.15397",
@@ -2145,29 +2148,59 @@
           "href": "https://arxiv.org/abs/2605.15397"
         },
         {
-          "label": "PDF",
-          "href": "https://arxiv.org/pdf/2605.15397v1"
+          "label": "PDF (preprint)",
+          "href": "https://arxiv.org/pdf/2605.15397"
+        },
+        {
+          "label": "Code",
+          "href": "https://github.com/ckn3/GoldMiningMDD"
+        },
+        {
+          "label": "Dataset",
+          "href": "https://huggingface.co/datasets/IRSC/ELDOR"
+        },
+        {
+          "label": "Checkpoints",
+          "href": "https://huggingface.co/IRSC/ELDOR-checkpoints"
         }
       ],
       "verification": {
-        "checkedOn": "2026-12-01",
-        "version": "arxiv-preprint",
-        "source": "https://arxiv.org/abs/2605.15397v1"
+        "checkedOn": "2026-12-17",
+        "version": "accepted-conference-paper",
+        "source": "https://arxiv.org/abs/2605.15397",
+        "method": "author-confirmed",
+        "note": "ICLR 2027 acceptance confirmed by Kangning Cui. Title and author order verified against the public arXiv preprint. Kangning Cui is the sole first author. Kangning Cui and Fan Yang are the corresponding authors."
       },
       "listing": {
-        "venue": "Preprint · 2026",
-        "year": 2026,
-        "kind": "preprint",
+        "venue": "ICLR'27 · Accepted",
+        "year": 2027,
+        "kind": "published",
         "resources": [
           {
             "label": "Preprint",
             "href": "https://arxiv.org/abs/2605.15397"
           },
           {
-            "label": "PDF",
-            "href": "https://arxiv.org/pdf/2605.15397v1"
+            "label": "PDF (preprint)",
+            "href": "https://arxiv.org/pdf/2605.15397"
+          },
+          {
+            "label": "Code",
+            "href": "https://github.com/ckn3/GoldMiningMDD"
+          },
+          {
+            "label": "Dataset",
+            "href": "https://huggingface.co/datasets/IRSC/ELDOR"
+          },
+          {
+            "label": "Checkpoints",
+            "href": "https://huggingface.co/IRSC/ELDOR-checkpoints"
           }
         ]
+      },
+      "authorMarks": {
+        "Kangning Cui": "†,*",
+        "Fan Yang": "*"
       }
     },
     "paper-visual-generation": {
@@ -2648,12 +2681,12 @@
     },
     "paper-basiskv": {
       "title": "BasisKV: Value Latents for Communication and Key Routing",
-      "bibtex": "@misc{zhang2026basiskv,\n  author = {Zhang, Lixun and\n            Shao, Zishan and\n            Cui, Kangning and\n            Liang, Yu and\n            Yang, Fan and\n            Chen, Yiran},\n  title = {{BasisKV}: Value Latents for Communication and Key Routing},\n  year = {2026},\n  url = {https://arxiv.org/abs/2611.02583v1},\n  eprint = {2611.02583},\n  archiveprefix = {arXiv},\n  version = {1},\n  note = {arXiv preprint, version 1},\n}\n",
+      "bibtex": "@inproceedings{zhang2027basiskv,\n  author = {Zhang, Lixun and\n            Shao, Zishan and\n            Cui, Kangning and\n            Liang, Yu and\n            Yang, Fan and\n            Chen, Yiran},\n  title = {{BasisKV}: Value Latents for Communication and Key Routing},\n  booktitle = {International Conference on Learning Representations},\n  year = {2027},\n  url = {https://arxiv.org/abs/2611.02583},\n  note = {Accepted conference paper},\n}\n",
       "source": {
         "label": "arXiv",
-        "url": "https://arxiv.org/abs/2611.02583v1"
+        "url": "https://arxiv.org/abs/2611.02583"
       },
-      "note": "arXiv version 1; latest available on 1 December 2026.",
+      "note": "Accepted at ICLR 2027. The link points to the arXiv preprint.",
       "metadataSources": [
         "https://arxiv.org/abs/2611.02583v1",
         "https://arxiv.org/abs/2611.02583",
@@ -2665,8 +2698,8 @@
           "href": "https://arxiv.org/abs/2611.02583"
         },
         {
-          "label": "PDF",
-          "href": "https://arxiv.org/pdf/2611.02583v1"
+          "label": "PDF (preprint)",
+          "href": "https://arxiv.org/pdf/2611.02583"
         },
         {
           "label": "Code",
@@ -2674,22 +2707,24 @@
         }
       ],
       "verification": {
-        "checkedOn": "2026-12-01",
-        "version": "arxiv-preprint",
-        "source": "https://arxiv.org/abs/2611.02583v1"
+        "checkedOn": "2026-12-17",
+        "version": "accepted-conference-paper",
+        "source": "https://arxiv.org/abs/2611.02583",
+        "method": "author-confirmed",
+        "note": "ICLR 2027 acceptance confirmed by Kangning Cui. Title and author order verified against the public arXiv preprint."
       },
       "listing": {
-        "venue": "Preprint · 2026",
-        "year": 2026,
-        "kind": "preprint",
+        "venue": "ICLR'27 · Accepted",
+        "year": 2027,
+        "kind": "published",
         "resources": [
           {
             "label": "Preprint",
             "href": "https://arxiv.org/abs/2611.02583"
           },
           {
-            "label": "PDF",
-            "href": "https://arxiv.org/pdf/2611.02583v1"
+            "label": "PDF (preprint)",
+            "href": "https://arxiv.org/pdf/2611.02583"
           },
           {
             "label": "Code",
@@ -3346,8 +3381,8 @@
           "title": "Compression & efficient inference",
           "ids": [
             "paper-basiskv",
-            "paper-post-compression-recovery",
             "paper-branch-space-quantization",
+            "paper-post-compression-recovery",
             "paper-provider-routing",
             "paper-lowrankarena-neurips",
             "paper-visual-token-compression",
@@ -3384,9 +3419,9 @@
         {
           "title": "Forest mapping & environmental change",
           "ids": [
+            "paper-eldor",
             "paper-awakeforest",
             "paper-geotalos",
-            "paper-eldor",
             "paper-raw-uav",
             "paper-palms-tgrs",
             "paper-palms-ijcai",

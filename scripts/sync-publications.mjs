@@ -15,12 +15,24 @@ function renderCitation(id, variant = 'badge-chip') {
     return `<details class="citation-details" data-citation-id="${escape(id)}" data-title="${escape(citation.title)}" data-source="${escape(publicSource)}" data-source-label="${escape(citation.source.label)}" data-note="${escape(citation.note)}"><summary class="${variant}" aria-label="View BibTeX citation: ${escape(citation.title)}">BibTeX</summary><pre><code>${escape(citation.bibtex.trim())}</code></pre></details>`;
 }
 
+function renderAuthors(citation, authors = citationMetadata(citation).authors) {
+    const marks = citation.authorMarks ?? {};
+    for (const name of Object.keys(marks)) assert.ok(authors.includes(name), `Missing credited author: ${name}`);
+    return authors.map(name => {
+        const label = name === 'Kangning Cui' ? `<strong class="main-author">${escape(name)}</strong>` : escape(name);
+        return marks[name] ? `${label}<sup>${escape(marks[name])}</sup>` : label;
+    }).join(', ');
+}
+
 function renderPaper(paper, section) {
     assert.match(paper.id, /^paper-[a-z0-9-]+$/);
     assert.ok(data.abstracts[paper.title], `Missing abstract: ${paper.id}`);
     // Author emphasis and contribution marks are the only markup in the registry.
-    const authorText = paper.authorsHtml.replace(/<\/?(?:span|sup)(?: class="main-author")?>/g, '');
-    assert.ok(!/[<>]/.test(authorText), `Unexpected author markup: ${paper.id}`);
+    if (paper.authorsHtml) {
+        const authorText = paper.authorsHtml.replace(/<\/?(?:span|sup)(?: class="main-author")?>/g, '');
+        assert.ok(!/[<>]/.test(authorText), `Unexpected author markup: ${paper.id}`);
+    }
+    const authorsHtml = paper.authorsHtml ?? renderAuthors(data.citations[paper.id]);
     const entryClass = section === 'journals' ? 'publication-entry' : 'conference-entry';
     const textClass = section === 'journals' ? 'publication-text' : 'conference-text';
     const highlight = paper.highlight === 'primary' ? ' highlight-entry' : paper.highlight === 'collaborative' ? ' collaborative-highlight' : '';
@@ -38,7 +50,7 @@ function renderPaper(paper, section) {
                 </a>
                 <div class="${textClass}">
                     <p class="title"><span class="paper-title"><strong>${escape(paper.title)}</strong></span><span class="venue">${escape(paper.venue)}</span></p>
-                    <p class="authors">${paper.authorsHtml}</p>
+                    <p class="authors">${authorsHtml}</p>
                     <div class="badges">
 ${badges}
                         ${renderCitation(paper.id)}
@@ -69,7 +81,7 @@ function renderRelated(id) {
         return `<a class="paper-inline" href="${escape(resource.href)}" target="_blank" rel="noopener noreferrer">${escape(resource.label)}</a>`;
     });
     const theme = paperThemes.get(id);
-    const authorLine = authors.map(name => name === 'Kangning Cui' ? `<strong class="main-author">${escape(name)}</strong>` : escape(name)).join(', ');
+    const authorLine = renderAuthors(citation, authors);
     const publicationYear = year !== citation.listing.year ? ` · Published ${year}` : '';
     const detailsLink = selectedIds.has(id) ? `<a class="paper-inline" href="#selected-${escape(id)}">Abstract &amp; details</a>` : '';
     return `            <article class="direction-item" data-publication-id="${escape(id)}" id="${escape(id)}" data-year="${year}" data-theme="${theme}" data-kind="${kind}" tabindex="-1">

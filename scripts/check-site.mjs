@@ -58,7 +58,7 @@ for (const featured of data.featured) {
     assert.ok(home.includes(`src="${paper.image.src}"`), `Missing featured research image: ${featured.id}`);
     assert.ok(home.includes(`<p class="research-highlight-role">${featured.authorRole}</p>`), `Missing featured author role: ${featured.id}`);
 }
-assert.deepEqual(data.featured.map(item => item.authorRole), ['Co-first author', 'Co-first and corresponding author', 'Co-author']);
+assert.deepEqual(data.featured.map(item => item.authorRole), ['Sole first author · Co-corresponding author', 'Co-first author', 'Co-first and corresponding author']);
 assert.ok(research.indexOf('id="modal-links"') < research.indexOf('class="modal-abstract-block"'), 'Modal resource links must precede the abstract');
 const entries = [...research.matchAll(/<article class="(?:publication-entry|conference-entry)[^"]*" id="([^"]+)">([\s\S]*?)<\/article>/g)];
 assert.deepEqual(entries.map(entry => entry[1]), paperIds.map(id => `selected-${id}`), 'Static paper order does not match the registry');
@@ -101,7 +101,11 @@ for (const [id, citation] of Object.entries(data.citations)) {
     for (const field of ['title', 'author', 'year', 'url']) assert.match(citation.bibtex, new RegExp(`\\b${field}\\s*=\\s*[{"]`, 'i'), `${id}: missing ${field}`);
     assert.match(citation.bibtex, /Cui, Kangning/, `${id}: wrong authors`);
     assert.equal(new URL(citation.source.url).protocol, 'https:');
-    if (citation.source.label === 'arXiv') {
+    if (citation.source.label === 'arXiv' && citation.verification.version === 'accepted-conference-paper') {
+        assert.equal(citation.verification.method, 'author-confirmed');
+        assert.match(citation.bibtex, /^@inproceedings\{/);
+        assert.match(citation.note, /Accepted at .*arXiv preprint/);
+    } else if (citation.source.label === 'arXiv') {
         assert.match(citation.bibtex, /^@misc\{/);
         assert.match(citation.note, /arXiv version/);
     }
@@ -110,7 +114,8 @@ for (const [id, citation] of Object.entries(data.citations)) {
 for (const [file, source] of [['publications.html', research], ['projects/geospatial-ai.html', html.get('projects/geospatial-ai.html')], ['projects/efficient-llm.html', html.get('projects/efficient-llm.html')], ['projects/medical-ai.html', html.get('projects/medical-ai.html')]]) {
     assert.doesNotMatch(source, /href="[^"]+\.bib(?:[?#][^"]*)?"/, `${file}: citations must not download`);
     const citations = [...source.matchAll(/<details class="citation-details" data-citation-id="([^"]+)"[^>]*>[\s\S]*?<code>([\s\S]*?)<\/code>[\s\S]*?<\/details>/g)];
-    assert.equal(citations.length, file === 'publications.html' ? relatedIds.length + paperIds.length : 3, `${file}: missing static citation fallback`);
+    const expectedCount = file === 'publications.html' ? relatedIds.length + paperIds.length : (source.match(/<article class="research-work"/g) || []).length;
+    assert.ok(expectedCount && citations.length === expectedCount, `${file}: missing static citation fallback`);
     for (const [, id, bibtex] of citations) {
         const escaped = data.citations[id].bibtex.trim().replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
         assert.equal(bibtex, escaped, `${file}: stale citation for ${id}`);
@@ -121,7 +126,7 @@ for (const paper of Object.values(data.selected).flat()) {
     assert.ok(fs.existsSync(path.join(root, paper.image.src)), `Missing publication image: ${paper.image.src}`);
     assert.ok(paper.image.width > 0 && paper.image.height > 0, `Missing publication image dimensions: ${paper.id}`);
 }
-assert.deepEqual(data.featured.map(feature => feature.id), ['paper-lowrankarena-neurips', 'paper-palms-ijcai', 'paper-ecg-horizons-neurips']);
+assert.deepEqual(data.featured.map(feature => feature.id), ['paper-eldor', 'paper-lowrankarena-neurips', 'paper-palms-ijcai']);
 
 const team = html.get('team.html');
 for (const [file, source] of [['index.html', home], ['team.html', team]]) {

@@ -32,7 +32,7 @@ for (const file of ['index.html']) {
                 <p class="research-highlight-contribution">${escape(feature.contribution)}</p>
                 <p class="research-highlight-venue">${venues}</p>
                 <p class="research-highlight-role">${escape(feature.authorRole)}</p>
-                <div class="research-highlight-links"><a href="${escape(destination)}" aria-label="Explore ${escape(feature.theme)} research">Explore research <span aria-hidden="true">→</span></a></div>
+                <div class="research-highlight-links"><a href="${escape(destination)}" aria-label="Explore research: ${escape(feature.heading)}">Explore research <span aria-hidden="true">→</span></a></div>
             </article>`;
     }).join('\n');
     const block = `<!-- featured-research:start -->
