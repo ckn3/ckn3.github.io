@@ -58,7 +58,7 @@ for (const featured of data.featured) {
     assert.ok(home.includes(`src="${paper.image.src}"`), `Missing featured research image: ${featured.id}`);
     assert.ok(home.includes(`<p class="research-highlight-role">${featured.authorRole}</p>`), `Missing featured author role: ${featured.id}`);
 }
-assert.deepEqual(data.featured.map(item => item.authorRole), ['Sole first author · Co-corresponding author', 'Co-first author', 'Co-first and corresponding author']);
+assert.deepEqual(data.featured.map(item => item.authorRole), ['First author · Co-corresponding author', 'Co-first author', 'Co-first and corresponding author']);
 assert.ok(research.indexOf('id="modal-links"') < research.indexOf('class="modal-abstract-block"'), 'Modal resource links must precede the abstract');
 const entries = [...research.matchAll(/<article class="(?:publication-entry|conference-entry)[^"]*" id="([^"]+)">([\s\S]*?)<\/article>/g)];
 assert.deepEqual(entries.map(entry => entry[1]), paperIds.map(id => `selected-${id}`), 'Static paper order does not match the registry');

@@ -23,7 +23,7 @@
       "id": "paper-eldor",
       "theme": "Geospatial AI",
       "heading": "Mapping illegal gold mining in the Amazon",
-      "authorRole": "Sole first author · Co-corresponding author",
+      "authorRole": "First author · Co-corresponding author",
       "contribution": "ELDOR pairs drone imagery of more than 2,500 hectares with detailed land-cover labels. Researchers can test whether models spot small mining sites that satellite images miss and distinguish stages of forest recovery.",
       "project": {
         "href": "projects/geospatial-ai.html#eldor"
@@ -2169,7 +2169,7 @@
         "version": "accepted-conference-paper",
         "source": "https://arxiv.org/abs/2605.15397",
         "method": "author-confirmed",
-        "note": "ICLR 2027 acceptance confirmed by Kangning Cui. Title and author order verified against the public arXiv preprint. Kangning Cui is the sole first author. Kangning Cui and Fan Yang are the corresponding authors."
+        "note": "ICLR 2027 acceptance confirmed by Kangning Cui. Title and author order verified against the public arXiv preprint. Kangning Cui is the first author. Kangning Cui and Fan Yang are the corresponding authors."
       },
       "listing": {
         "venue": "ICLR'27 · Accepted",
