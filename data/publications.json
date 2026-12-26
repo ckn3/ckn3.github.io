@@ -2525,17 +2525,17 @@
         "url": "https://openreview.net/forum?id=4WBHLctnUf",
         "public": false
       },
-      "note": "Accepted at AAAI 2027.",
+      "note": "Accepted for poster presentation at AAAI 2027.",
       "metadataSources": [
         "https://openreview.net/forum?id=4WBHLctnUf"
       ],
       "resources": [],
       "verification": {
-        "checkedOn": "2026-12-01",
+        "checkedOn": "2026-12-26",
         "version": "accepted-conference-paper",
         "source": "https://openreview.net/forum?id=4WBHLctnUf",
         "method": "author-confirmed",
-        "note": "Title, author order, and AAAI 2027 acceptance supplied by Kangning Cui on 2026-12-01. Anonymous browser checks confirmed that the forum requires login and the PDF returns HTTP 403. Public access links are withheld until a publicly readable version is available.",
+        "note": "Title, author order, and AAAI 2027 acceptance supplied by Kangning Cui on 2026-12-01. Poster presentation confirmed by Kangning Cui on 2026-12-26. Anonymous browser checks confirmed that the forum requires login and the PDF returns HTTP 403. Public access links are withheld until a publicly readable version is available.",
         "access": {
           "checkedOn": "2026-12-01",
           "anonymous": "restricted",
@@ -2544,7 +2544,7 @@
         }
       },
       "listing": {
-        "venue": "AAAI'27 · Accepted",
+        "venue": "AAAI'27, Poster",
         "year": 2027,
         "kind": "published",
         "resources": []
@@ -2558,17 +2558,17 @@
         "url": "https://openreview.net/forum?id=qyPA1BMHxy",
         "public": false
       },
-      "note": "Accepted at AAAI 2027.",
+      "note": "Accepted for poster presentation at AAAI 2027.",
       "metadataSources": [
         "https://openreview.net/forum?id=qyPA1BMHxy"
       ],
       "resources": [],
       "verification": {
-        "checkedOn": "2026-12-01",
+        "checkedOn": "2026-12-26",
         "version": "accepted-conference-paper",
         "source": "https://openreview.net/forum?id=qyPA1BMHxy",
         "method": "author-confirmed",
-        "note": "Title, author order, and AAAI 2027 acceptance supplied by Kangning Cui on 2026-12-01. Anonymous browser checks confirmed that the forum requires login and the PDF returns HTTP 403. Public access links are withheld until a publicly readable version is available.",
+        "note": "Title, author order, and AAAI 2027 acceptance supplied by Kangning Cui on 2026-12-01. Poster presentation confirmed by Kangning Cui on 2026-12-26. Anonymous browser checks confirmed that the forum requires login and the PDF returns HTTP 403. Public access links are withheld until a publicly readable version is available.",
         "access": {
           "checkedOn": "2026-12-01",
           "anonymous": "restricted",
@@ -2577,7 +2577,7 @@
         }
       },
       "listing": {
-        "venue": "AAAI'27 · Accepted",
+        "venue": "AAAI'27, Poster",
         "year": 2027,
         "kind": "published",
         "resources": []
