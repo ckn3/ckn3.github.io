@@ -18,13 +18,18 @@ const footerLinks = [
     ['Scopus', 'https://www.scopus.com/authid/detail.uri?authorId=57226829865'],
 ];
 function renderFooter(label, file) {
+    const prefix = file === '404.html' ? '/' : file.includes('/') ? '../' : '';
     return `<footer class="site-footer">
         <div class="site-footer-inner">
-            <div class="site-footer-copy">Kangning Cui${file === 'index.html' ? '<span class="site-footer-office">Office: AC4-422 · CityU-DG</span>' : ''}</div>
+            <div class="site-footer-copy">Kangning Cui${file === 'index.html' ? '<span class="site-footer-office">Office: AC4-422 · CityU-DG</span>' : ''}
+                <span class="site-footer-meta">Last updated: ${label}</span>
+            </div>
             <div class="site-footer-links">
 ${footerLinks.map(([name, href]) => `                <a href="${href.replaceAll('&', '&amp;')}"${href.startsWith('https:') ? ' target="_blank" rel="noopener noreferrer"' : ''}>${name}</a>`).join('\n')}
             </div>
-            <div class="site-footer-meta">Last updated: ${label}</div>
+            <a class="university-link" href="https://www.cityu-dg.edu.cn/en/home">
+                <img src="${prefix}assets/cityu-dg.png" alt="City University of Hong Kong (Dongguan)" width="288" height="60">
+            </a>
         </div>
     </footer>`;
 }
