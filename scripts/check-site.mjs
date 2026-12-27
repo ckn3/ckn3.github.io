@@ -41,8 +41,14 @@ for (const [file, source] of html) {
 }
 
 const home = html.get('index.html');
-const news = home.slice(home.indexOf('aria-labelledby="news"'), home.indexOf('<details class="text-disclosure news-archive"'));
-assert.equal((news.match(/class="news-card"/g) || []).length, 3);
+const newsStart = home.indexOf('aria-labelledby="news"');
+const news = home.slice(newsStart, home.indexOf('</section>', newsStart));
+const [recent, archive] = news.split('<details class="text-disclosure news-archive">');
+assert.ok(archive, 'Missing earlier news');
+assert.equal((recent.match(/class="news-card"/g) || []).length, 3);
+const months = [...news.matchAll(/<time class="news-date" datetime="(\d{4}-(?:0[1-9]|1[0-2]))"/g)].map(match => match[1]);
+assert.equal(months.length, news.match(/class="news-card"/g).length, 'Each news item needs a valid month');
+assert.deepEqual(months, [...months].sort().reverse(), 'Recent and earlier news must be in reverse chronological order');
 assert.ok(home.indexOf('id="featured-research"') < home.indexOf('id="news"'));
 assert.ok(home.indexOf('id="featured-research"') < home.indexOf('id="positions"'));
 assert.match(home, /class="hero-role"><strong>Assistant Professor of Data Science<\/strong>/);
