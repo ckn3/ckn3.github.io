@@ -22,9 +22,9 @@
     {
       "id": "paper-eldor",
       "theme": "Geospatial AI",
-      "heading": "Mapping illegal gold mining in the Amazon",
+      "heading": "ELDOR",
       "authorRole": "First author · Co-corresponding author",
-      "contribution": "ELDOR pairs drone imagery of more than 2,500 hectares with detailed land-cover labels. Researchers can test whether models spot small mining sites that satellite images miss and distinguish stages of forest recovery.",
+      "contribution": "Drone imagery and land-cover labels from over 2,500 hectares of the Amazon help researchers detect small illegal gold mines and track forest recovery.",
       "project": {
         "href": "projects/geospatial-ai.html#eldor"
       }
@@ -32,9 +32,9 @@
     {
       "id": "paper-lowrankarena-neurips",
       "theme": "Efficient & Reliable ML",
-      "heading": "Understanding the cost of compression",
+      "heading": "LowRankArena",
       "authorRole": "Co-first author",
-      "contribution": "LowRankArena shows that fewer parameters do not always mean faster inference. By exposing trade-offs between model quality, memory, and latency, it helps researchers judge whether compression delivers useful savings under real deployment constraints.",
+      "contribution": "Compare compressed language models on accuracy, memory use and latency. Fewer parameters do not always make inference faster.",
       "project": {
         "href": "projects/efficient-llm.html#evaluation"
       }
@@ -45,9 +45,9 @@
         "paper-palms-tgrs"
       ],
       "theme": "Geospatial AI",
-      "heading": "From aerial imagery to forest maps",
+      "heading": "PRISM and PalmDSNet",
       "authorRole": "Co-first author · Corresponding author",
-      "contribution": "Where palms grow matters for understanding tropical forests and planning conservation. PRISM and PalmDSNet make those spatial patterns measurable from aerial imagery, connecting individual-tree mapping with ecological monitoring across diverse forest landscapes.",
+      "contribution": "Mapping individual palms from aerial images lets ecologists compare how palms are distributed across tropical forests and plan conservation surveys.",
       "project": {
         "href": "projects/geospatial-ai.html#prism"
       }

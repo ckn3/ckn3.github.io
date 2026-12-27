@@ -24,15 +24,13 @@ for (const file of ['index.html']) {
             return escape(publication.venue.replace(/^\[|\]$/g, ''));
         }).join('<span aria-hidden="true"> · </span>');
         return `            <article class="research-highlight">
-                <p class="research-highlight-theme">${escape(feature.theme)}</p>
-                <h3>${escape(feature.heading)}</h3>
                 <div class="research-highlight-image">
                     <img src="${escape(image.src)}" alt="${escape(image.alt)}" width="${image.width}" height="${image.height}" loading="lazy" decoding="async">
                 </div>
+                <h3><a href="${escape(destination)}">${escape(feature.heading)} <span aria-hidden="true">→</span></a></h3>
                 <p class="research-highlight-contribution">${escape(feature.contribution)}</p>
                 <p class="research-highlight-venue">${venues}</p>
                 <p class="research-highlight-role">${escape(feature.authorRole)}</p>
-                <div class="research-highlight-links"><a href="${escape(destination)}" aria-label="Explore research: ${escape(feature.heading)}">Explore research <span aria-hidden="true">→</span></a></div>
             </article>`;
     }).join('\n');
     const block = `<!-- featured-research:start -->
