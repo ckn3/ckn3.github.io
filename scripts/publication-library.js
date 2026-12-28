@@ -22,7 +22,10 @@ document.addEventListener('DOMContentLoaded', function () {
     var pageSize = 5;
     var limit = pageSize;
     var matches = rows;
-    function normalize(value) { return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
+    function normalize(value) {
+        return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+            .replace(/['’](\d{2})\b/g, ' 20$1').toLowerCase();
+    }
     var searchable = new Map(rows.map(function (row) {
         return [row, normalize(['.direction-title', '.library-authors', '.venue-inline'].map(function (selector) {
             return row.querySelector(selector).textContent;
@@ -41,7 +44,8 @@ document.addEventListener('DOMContentLoaded', function () {
         });
         var visible = new Set(matches.slice(0, limit));
         rows.forEach(function (row) { row.hidden = !visible.has(row); });
-        count.textContent = 'Showing ' + visible.size + ' of ' + matches.length + ' matching publications (' + rows.length + ' total)';
+        count.textContent = 'Showing ' + visible.size + ' of ' + matches.length
+            + (matches.length === rows.length ? ' publications' : ' matches');
         empty.hidden = matches.length > 0;
         more.hidden = limit >= matches.length;
         more.textContent = 'Show ' + Math.min(pageSize, matches.length - limit) + ' more publications';

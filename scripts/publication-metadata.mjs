@@ -1,5 +1,11 @@
 import { parseBibtex } from './bibtex.mjs';
 
+// Keep the meeting year even when it differs from the bibliography year.
+export function displayVenue(label) {
+    return label.replace(/^\[|\]$/g, '').replace(/'(\d{2})\b/g, ' 20$1')
+        .replace(/, (ED Track|Applications Track|Accepted|Findings|Oral|Poster|Spotlight)\b/g, ' · $1');
+}
+
 // The citation registry is the single source for displayed authors and indexing.
 export function plainBibtex(value = '') {
     const accents = { "'": '\u0301', '`': '\u0300', '"': '\u0308', '~': '\u0303', '^': '\u0302', '=': '\u0304' };

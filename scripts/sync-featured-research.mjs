@@ -1,4 +1,5 @@
 import { readFile, writeFile } from 'node:fs/promises';
+import { displayVenue } from './publication-metadata.mjs';
 
 // Homepage highlights share the publication data but are not repeated on Research.
 const root = new URL('../', import.meta.url);
@@ -21,15 +22,17 @@ for (const file of ['index.html']) {
         const destination = feature.project?.href || `${prefix}#${paper.id}`;
         if (!feature.authorRole) throw new Error(`Missing author role: ${feature.id}`);
         const venues = publications.map(publication => {
-            return escape(publication.venue.replace(/^\[|\]$/g, ''));
+            return escape(displayVenue(publication.venue));
         }).join('<span aria-hidden="true"> · </span>');
         return `            <article class="research-highlight">
-                <div class="research-highlight-image">
-                    <img src="${escape(image.src)}" alt="${escape(image.alt)}" width="${image.width}" height="${image.height}" loading="lazy" decoding="async">
-                </div>
-                <h3><a href="${escape(destination)}">${escape(feature.heading)} <span aria-hidden="true">→</span></a></h3>
-                <p class="research-highlight-contribution">${escape(feature.contribution)}</p>
+                <a class="highlight-link" href="${escape(destination)}" aria-labelledby="heading-${escape(feature.id)}">
+                    <div class="research-highlight-image">
+                        <img src="${escape(image.src)}" alt="${escape(image.alt)}" width="${image.width}" height="${image.height}" loading="lazy" decoding="async">
+                    </div>
+                    <h3 id="heading-${escape(feature.id)}">${escape(feature.heading)} <span aria-hidden="true">↗</span></h3>
+                </a>
                 <p class="research-highlight-venue">${venues}</p>
+                <p class="research-highlight-contribution">${escape(feature.contribution)}</p>
                 <p class="research-highlight-role">${escape(feature.authorRole)}</p>
             </article>`;
     }).join('\n');

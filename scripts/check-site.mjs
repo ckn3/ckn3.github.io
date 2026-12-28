@@ -59,10 +59,16 @@ const research = html.get('publications.html');
 assert.doesNotMatch(research, /id="featured-research"|href="#featured-research"|publications-fallback/);
 assert.equal((home.match(/class="research-highlight"/g) || []).length, 3);
 assert.equal((home.match(/class="research-highlight-image"/g) || []).length, 3);
+assert.match(home, /href="publications\.html#all-publications"/);
+for (const file of ['efficient-llm', 'geospatial-ai', 'medical-ai']) {
+    assert.ok(home.includes(`href="projects/${file}.html"`), `Missing research area: ${file}`);
+}
 for (const featured of data.featured) {
     const paper = Object.values(data.selected).flat().find(item => item.id === featured.id);
     assert.ok(home.includes(`src="${paper.image.src}"`), `Missing featured research image: ${featured.id}`);
     assert.ok(home.includes(`<p class="research-highlight-role">${featured.authorRole}</p>`), `Missing featured author role: ${featured.id}`);
+    const headingId = `heading-${featured.id}`;
+    assert.ok(home.includes(`aria-labelledby="${headingId}"`) && ids.get('index.html').has(headingId), `Missing link label: ${featured.id}`);
 }
 assert.deepEqual(data.featured.map(item => item.authorRole), ['First author · Co-corresponding author', 'Co-first author', 'Co-first author · Corresponding author']);
 assert.ok(research.indexOf('id="modal-links"') < research.indexOf('class="modal-abstract-block"'), 'Modal resource links must precede the abstract');
@@ -70,6 +76,8 @@ const entries = [...research.matchAll(/<article class="(?:publication-entry|conf
 assert.deepEqual(entries.map(entry => entry[1]), paperIds.map(id => `selected-${id}`), 'Static paper order does not match the registry');
 for (const [, id, content] of entries) {
     assert.ok(ids.get('publications.html').has(id), `Paper anchor is not in HTML: ${id}`);
+    assert.match(content, /<h3 class="paper-title">[^<]+<\/h3>/, `${id}: missing title heading`);
+    assert.match(content, /<span class="venue">[^<]*\b20\d\d\b[^<]*<\/span>/, `${id}: missing venue year`);
     assert.match(content, /<details class="publication-details">/, `${id}: missing no-script details`);
     assert.match(content, /<summary [^>]*aria-label="View publication details: [^"]+">Details<\/summary>/);
     assert.match(content, /<p class="publication-abstract">[^<]+<\/p>/, `${id}: missing static abstract`);

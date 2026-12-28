@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFile, writeFile } from 'node:fs/promises';
-import { citationMetadata, publicationSchema } from './publication-metadata.mjs';
+import { citationMetadata, displayVenue, publicationSchema } from './publication-metadata.mjs';
 
 const root = new URL('../', import.meta.url);
 const data = JSON.parse(await readFile(new URL('data/publications.json', root), 'utf8'));
@@ -49,7 +49,7 @@ function renderPaper(paper, section) {
                     <img src="${escape(image.src)}" alt="${escape(image.alt)}" width="${image.width}" height="${image.height}" loading="lazy" decoding="async">
                 </a>
                 <div class="${textClass}">
-                    <p class="title"><span class="paper-title"><strong>${escape(paper.title)}</strong></span><span class="venue">${escape(paper.venue)}</span></p>
+                    <div class="title"><h3 class="paper-title">${escape(paper.title)}</h3><span class="venue">${escape(displayVenue(paper.venue))}</span></div>
                     <p class="authors">${authorsHtml}</p>
                     <div class="badges">
 ${badges}
@@ -85,9 +85,10 @@ function renderRelated(id) {
     const publicationYear = year !== citation.listing.year ? ` · Published ${year}` : '';
     const detailsLink = selectedIds.has(id) ? `<a class="paper-inline" href="#selected-${escape(id)}">Abstract &amp; details</a>` : '';
     return `            <article class="direction-item" data-publication-id="${escape(id)}" id="${escape(id)}" data-year="${year}" data-theme="${theme}" data-kind="${kind}" tabindex="-1">
-                <div class="direction-title"><a href="#${escape(id)}" aria-label="Permanent link: ${escape(citation.title)}">${escape(citation.title)}</a></div>
+                <div class="library-meta"><span class="venue-inline">${escape(displayVenue(venue) + publicationYear)}</span><span class="library-theme">${escape(themeNames[theme])}</span></div>
+                <h3 class="direction-title"><a href="#${escape(id)}" aria-label="Permanent link: ${escape(citation.title)}">${escape(citation.title)}</a></h3>
                 <p class="library-authors">${authorLine}</p>
-                <div class="direction-resources"><span class="venue-inline">${escape(venue + publicationYear)}</span><span class="library-theme">${escape(themeNames[theme])}</span>${links.join('')}${renderCitation(id, 'citation-inline')}${detailsLink}</div>
+                <div class="direction-resources">${links.join('')}${renderCitation(id, 'citation-inline')}${detailsLink}</div>
             </article>`;
 }
 const libraryIds = [...paperThemes.keys()].sort((a, b) => citationMetadata(data.citations[b]).year - citationMetadata(data.citations[a]).year);

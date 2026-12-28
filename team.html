@@ -28,8 +28,8 @@
     <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
     <link rel="manifest" href="site.webmanifest">
-    <link rel="stylesheet" href="styles/site.css?v=2026122802">
-    <link rel="stylesheet" href="styles/community-pages.css?v=2026122802">
+    <link rel="stylesheet" href="styles/site.css?v=2026122803">
+    <link rel="stylesheet" href="styles/community-pages.css?v=2026122803">
     <script src="scripts/schema.js?v=2026110301" defer></script>
     <script src="scripts/site.js?v=2026122701" defer></script>
     <title>Team | Kangning Cui</title>
@@ -220,38 +220,19 @@
         </details>
     </section>
 
-    <div class="content page-panel">
-        <div class="team-section">
-            <div class="section-header">
-                <h2 id="group-photos">Wake Forest Group (2026)</h2>
-            </div>
-            <div class="imaging-gallery">
-                <div class="archive-figure">
-                    <img src="figures/main/wfu_group.webp" alt="Wake Forest University group photo" class="gallery-trigger" loading="lazy" decoding="async" width="1600" height="1069">
-                    <div class="archive-caption">Wake Forest University group photo, 2026.</div>
-                </div>
-                <div class="archive-note">
-                    <div class="archive-label">Archive Note</div>
-                    <p class="section-intro">A 2026 group photo at Wake Forest University, including members of Dr. Paul Pauca's group, Dr. Alqahtani, and me.</p>
-                </div>
-            </div>
+    <section class="content page-panel" aria-labelledby="group-photos">
+        <div class="section-header"><h2 id="group-photos">Group Photos</h2></div>
+        <div class="imaging-gallery">
+            <figure>
+                <img src="figures/main/wfu_group.webp" alt="Group at Wake Forest University" class="gallery-trigger" loading="lazy" decoding="async" width="1600" height="1069">
+                <figcaption><strong>Wake Forest University, 2026</strong> With Dr. Alqahtani and members of Dr. Paul Pauca’s group.</figcaption>
+            </figure>
+            <figure>
+                <img src="figures/main/group1.webp" alt="CityU Imaging Group" class="gallery-trigger" loading="lazy" decoding="async" width="1600" height="1200">
+                <figcaption><strong>CityU Imaging Group, 2023</strong> City University of Hong Kong.</figcaption>
+            </figure>
         </div>
-        <div class="team-section">
-            <div class="section-header">
-                <h2>CityU Imaging Group (2023)</h2>
-            </div>
-            <div class="imaging-gallery">
-                <div class="archive-figure">
-                    <img src="figures/main/group1.webp" alt="CityU Imaging Group photo 1" class="gallery-trigger" loading="lazy" decoding="async" width="1600" height="1200">
-                    <div class="archive-caption">CityU Imaging Group, Hong Kong, 2023.</div>
-                </div>
-                <div class="archive-note">
-                    <div class="archive-label">Archive Note</div>
-                    <p class="section-intro">Group photo from City University of Hong Kong, kept here as a small record from my time with the imaging group.</p>
-                </div>
-            </div>
-        </div>
-    </div>
+    </section>
     <div class="gallery-modal" id="gallery-modal" aria-hidden="true">
         <div class="gallery-modal-panel" role="dialog" aria-modal="true" aria-label="Image preview">
             <button type="button" class="gallery-modal-close" id="gallery-modal-close" aria-label="Close image preview">×</button>
